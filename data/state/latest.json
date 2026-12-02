@@ -1,6 +1,6 @@
 {
- "as_of": "2026-11-30",
- "generated_at": "2026-12-01T10:53:08+00:00",
+ "as_of": "2026-12-01",
+ "generated_at": "2026-12-02T17:29:34+00:00",
  "mode": "PAPER_TRADING",
  "data_source": "yfinance",
  "model": {
@@ -10,7 +10,7 @@
   "base_rate": null,
   "threshold": null
  },
- "symbols_analyzed": 499,
- "symbols_eligible": 499,
+ "symbols_analyzed": 498,
+ "symbols_eligible": 498,
  "opportunities": 30
 }

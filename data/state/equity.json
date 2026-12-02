@@ -1,6 +1,6 @@
 {
  "initial_capital": 100000.0,
- "cash": 9723.91,
+ "cash": 4570.39,
  "history": [
   {
    "date": "2026-10-02",
@@ -288,6 +288,13 @@
    "cash": 9723.91,
    "invested": 89172.29,
    "open_positions": 18
+  },
+  {
+   "date": "2026-12-01",
+   "equity": 98424.47,
+   "cash": 4570.39,
+   "invested": 93854.08,
+   "open_positions": 19
   }
  ]
 }
