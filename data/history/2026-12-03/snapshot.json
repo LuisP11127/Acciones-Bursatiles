@@ -1,0 +1,1470 @@
+{
+ "as_of": "2026-12-03",
+ "generated_at": "2026-12-04T11:04:54+00:00",
+ "mode": "PAPER_TRADING",
+ "data_source": "yfinance",
+ "config_hash": "1ccbcd0069d0",
+ "features_version": "f1",
+ "model": {
+  "available": false,
+  "version": null,
+  "reason": "No hay modelo neuronal en producción todavía.",
+  "base_rate": null,
+  "threshold": null
+ },
+ "universe_size": 503,
+ "symbols_analyzed": 497,
+ "symbols_eligible": 497,
+ "symbols_skipped": 6,
+ "deep_analyzed": 60,
+ "news_providers": [
+  "yahoo",
+  "google_rss",
+  "finnhub"
+ ],
+ "market": [
+  {
+   "symbol": "SPY",
+   "price": 739.179993,
+   "change_1d": 0.000433,
+   "ret21": -0.02011,
+   "ret63": -0.041588,
+   "ma7": 730.544285,
+   "ma25": 739.396394,
+   "ma99": 756.964846,
+   "rsi14": 49.660985,
+   "trend": "Bajista"
+  },
+  {
+   "symbol": "QQQ",
+   "price": 672.159973,
+   "change_1d": 0.008855,
+   "ret21": -0.019146,
+   "ret63": -0.062438,
+   "ma7": 655.657139,
+   "ma25": 666.087202,
+   "ma99": 705.258604,
+   "rsi14": 50.361188,
+   "trend": "Bajista"
+  },
+  {
+   "symbol": "DIA",
+   "price": 511.730011,
+   "change_1d": -0.001717,
+   "ret21": -0.009206,
+   "ret63": -0.043464,
+   "ma7": 507.07714,
+   "ma25": 511.348532,
+   "ma99": 519.915325,
+   "rsi14": 51.225719,
+   "trend": "Bajista"
+  },
+  {
+   "symbol": "IWM",
+   "price": 276.709991,
+   "change_1d": -0.000939,
+   "ret21": -0.011008,
+   "ret63": -0.060156,
+   "ma7": 273.228572,
+   "ma25": 274.5752,
+   "ma99": 284.949572,
+   "rsi14": 53.191217,
+   "trend": "Bajista"
+  }
+ ],
+ "opportunities": [
+  {
+   "rank": 1,
+   "symbol": "BBY",
+   "name": "Best Buy",
+   "sector": "Consumer Discretionary",
+   "price": 104.43,
+   "change_1d": 0.005876,
+   "final_score": 79.4,
+   "statistical_score": 80.576889,
+   "news_score": 96.3,
+   "fundamental_score": 68.0,
+   "neural_score": null,
+   "risk_score": 66.83947,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Muy positivo",
+   "summary": "Seleccionada porque: Precio +14.4% sobre la MA(99) (104.43 vs 91.27); Precio +3.3% sobre la MA(25); La MA(7) está por encima de la MA(25); La MA(25) está por encima de la MA(99); La MA(7) cruzó por encima de la MA(25) hace 3 sesiones; La MA(99) sube (+2.5% en 10 sesiones).",
+   "breakdown": {
+    "final_score": 79.4,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 37.6,
+     "news": 19.26,
+     "fundamental": 13.6,
+     "risk": 8.91
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 2,
+   "symbol": "MA",
+   "name": "Mastercard",
+   "sector": "Financials",
+   "price": 666.830017,
+   "change_1d": -0.007974,
+   "final_score": 76.1,
+   "statistical_score": 77.418427,
+   "news_score": 81.8,
+   "fundamental_score": 64.8,
+   "neural_score": null,
+   "risk_score": 79.660507,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Muy positivo",
+   "summary": "Seleccionada porque: Precio +12.1% sobre la MA(99) (666.83 vs 595.00); Precio +2.1% sobre la MA(25); La MA(7) está por encima de la MA(25); La MA(25) está por encima de la MA(99); La MA(7) cruzó por encima de la MA(25) hace 3 sesiones; La MA(99) sube (+2.1% en 10 sesiones).",
+   "breakdown": {
+    "final_score": 76.1,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 36.13,
+     "news": 16.36,
+     "fundamental": 12.96,
+     "risk": 10.62
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 3,
+   "symbol": "V",
+   "name": "Visa Inc.",
+   "sector": "Financials",
+   "price": 430.329987,
+   "change_1d": -0.006419,
+   "final_score": 75.7,
+   "statistical_score": 78.335579,
+   "news_score": 73.4,
+   "fundamental_score": 69.9,
+   "neural_score": null,
+   "risk_score": 78.739868,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Muy positivo",
+   "summary": "Seleccionada porque: Precio +11.7% sobre la MA(99) (430.33 vs 385.21); Precio +2.2% sobre la MA(25); La MA(7) está por encima de la MA(25); La MA(25) está por encima de la MA(99); La MA(7) cruzó por encima de la MA(25) hace 2 sesiones; La MA(99) sube (+1.8% en 10 sesiones).",
+   "breakdown": {
+    "final_score": 75.7,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 36.56,
+     "news": 14.68,
+     "fundamental": 13.98,
+     "risk": 10.5
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 4,
+   "symbol": "MAR",
+   "name": "Marriott International",
+   "sector": "Consumer Discretionary",
+   "price": 424.049988,
+   "change_1d": -0.007281,
+   "final_score": 74.8,
+   "statistical_score": 74.463905,
+   "news_score": 79.5,
+   "fundamental_score": 67.3,
+   "neural_score": null,
+   "risk_score": 80.350128,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Muy positivo",
+   "summary": "Seleccionada porque: Precio +13.3% sobre la MA(99) (424.05 vs 374.23); Precio +1.3% sobre la MA(25); La MA(7) está por encima de la MA(25); La MA(25) está por encima de la MA(99); La MA(99) sube (+1.3% en 10 sesiones); Rentabilidad de 3 meses +26.4%.",
+   "breakdown": {
+    "final_score": 74.8,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 34.75,
+     "news": 15.9,
+     "fundamental": 13.46,
+     "risk": 10.71
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 5,
+   "symbol": "NDAQ",
+   "name": "Nasdaq, Inc.",
+   "sector": "Financials",
+   "price": 111.580002,
+   "change_1d": -0.011254,
+   "final_score": 74.7,
+   "statistical_score": 77.630585,
+   "news_score": 72.9,
+   "fundamental_score": 66.9,
+   "neural_score": null,
+   "risk_score": 78.488159,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Muy positivo",
+   "summary": "Seleccionada porque: Precio +13.7% sobre la MA(99) (111.58 vs 98.11); Precio +3.5% sobre la MA(25); La MA(7) está por encima de la MA(25); La MA(25) está por encima de la MA(99); La MA(7) cruzó por encima de la MA(25) hace 2 sesiones; La MA(99) sube (+2.3% en 10 sesiones).",
+   "breakdown": {
+    "final_score": 74.7,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 36.23,
+     "news": 14.58,
+     "fundamental": 13.38,
+     "risk": 10.47
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 6,
+   "symbol": "CME",
+   "name": "CME Group",
+   "sector": "Financials",
+   "price": 317.079987,
+   "change_1d": -0.020239,
+   "final_score": 74.4,
+   "statistical_score": 73.478775,
+   "news_score": 77.8,
+   "fundamental_score": 68.9,
+   "neural_score": null,
+   "risk_score": 80.805038,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Muy positivo",
+   "summary": "Seleccionada porque: Precio +12.5% sobre la MA(99) (317.08 vs 281.86); Precio +2.1% sobre la MA(25); La MA(7) está por encima de la MA(25); La MA(25) está por encima de la MA(99); La MA(99) sube (+2.7% en 10 sesiones); Rentabilidad de 3 meses +12.9%.",
+   "breakdown": {
+    "final_score": 74.4,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 34.29,
+     "news": 15.56,
+     "fundamental": 13.78,
+     "risk": 10.77
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 7,
+   "symbol": "EXPD",
+   "name": "Expeditors International",
+   "sector": "Industrials",
+   "price": 207.940002,
+   "change_1d": 0.002604,
+   "final_score": 74.3,
+   "statistical_score": 75.368614,
+   "news_score": 77.1,
+   "fundamental_score": 68.7,
+   "neural_score": null,
+   "risk_score": 75.108253,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Muy positivo",
+   "summary": "Seleccionada porque: Precio +10.2% sobre la MA(99) (207.94 vs 188.61); Precio +6.3% sobre la MA(25); La MA(7) está por encima de la MA(25); La MA(25) está por encima de la MA(99); La MA(7) cruzó por encima de la MA(25) hace 3 sesiones; La MA(99) sube (+1.6% en 10 sesiones).",
+   "breakdown": {
+    "final_score": 74.3,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 35.17,
+     "news": 15.42,
+     "fundamental": 13.74,
+     "risk": 10.01
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 8,
+   "symbol": "GWW",
+   "name": "W. W. Grainger",
+   "sector": "Industrials",
+   "price": 1448.98999,
+   "change_1d": 0.002713,
+   "final_score": 74.3,
+   "statistical_score": 71.709145,
+   "news_score": 83.9,
+   "fundamental_score": 69.6,
+   "neural_score": null,
+   "risk_score": 75.729301,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Muy positivo",
+   "summary": "Seleccionada porque: Precio +8.0% sobre la MA(99) (1448.99 vs 1341.36); Precio +1.0% sobre la MA(25); La MA(25) está por encima de la MA(99); La MA(99) sube (+0.5% en 10 sesiones); Rentabilidad de 3 meses +10.6%; Supera al S&P 500 en +14.7 puntos en 3 meses.",
+   "breakdown": {
+    "final_score": 74.3,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 33.46,
+     "news": 16.78,
+     "fundamental": 13.92,
+     "risk": 10.1
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 9,
+   "symbol": "DUK",
+   "name": "Duke Energy",
+   "sector": "Utilities",
+   "price": 131.350006,
+   "change_1d": 0.000305,
+   "final_score": 74.2,
+   "statistical_score": 71.781097,
+   "news_score": 91.4,
+   "fundamental_score": 54.3,
+   "neural_score": null,
+   "risk_score": 86.420555,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Muy positivo",
+   "summary": "Seleccionada porque: Precio +7.6% sobre la MA(99) (131.35 vs 122.11); Precio +1.8% sobre la MA(25); La MA(7) está por encima de la MA(25); La MA(25) está por encima de la MA(99); La MA(25) cruzó por encima de la MA(99) hace 18 sesiones; La MA(99) sube (+0.5% en 10 sesiones).",
+   "breakdown": {
+    "final_score": 74.2,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 33.5,
+     "news": 18.28,
+     "fundamental": 10.86,
+     "risk": 11.52
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 10,
+   "symbol": "PTC",
+   "name": "PTC Inc.",
+   "sector": "Information Technology",
+   "price": 196.600006,
+   "change_1d": -0.001422,
+   "final_score": 74.2,
+   "statistical_score": 72.705154,
+   "news_score": 79.4,
+   "fundamental_score": 59.2,
+   "neural_score": null,
+   "risk_score": 93.773018,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Muy positivo",
+   "summary": "Seleccionada porque: Precio +20.0% sobre la MA(99) (196.60 vs 163.83); Precio +0.4% sobre la MA(25); La MA(7) está por encima de la MA(25); La MA(25) está por encima de la MA(99); La MA(99) sube (+4.7% en 10 sesiones); Rentabilidad de 3 meses +31.0%.",
+   "breakdown": {
+    "final_score": 74.2,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 33.93,
+     "news": 15.88,
+     "fundamental": 11.84,
+     "risk": 12.5
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 11,
+   "symbol": "DIS",
+   "name": "Walt Disney Company (The)",
+   "sector": "Communication Services",
+   "price": 129.949997,
+   "change_1d": -0.010659,
+   "final_score": 74.0,
+   "statistical_score": 75.171806,
+   "news_score": 72.8,
+   "fundamental_score": 70.6,
+   "neural_score": null,
+   "risk_score": 76.931755,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Muy positivo",
+   "summary": "Seleccionada porque: Precio +19.5% sobre la MA(99) (129.95 vs 108.75); Precio +7.9% sobre la MA(25); La MA(7) está por encima de la MA(25); La MA(25) está por encima de la MA(99); La MA(99) sube (+2.7% en 10 sesiones); Rentabilidad de 3 meses +21.3%.",
+   "breakdown": {
+    "final_score": 74.0,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 35.08,
+     "news": 14.56,
+     "fundamental": 14.12,
+     "risk": 10.26
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 14,
+   "symbol": "UPS",
+   "name": "United Parcel Service",
+   "sector": "Industrials",
+   "price": 119.129997,
+   "change_1d": 0.011634,
+   "final_score": 73.9,
+   "statistical_score": 76.489998,
+   "news_score": 86.2,
+   "fundamental_score": 53.3,
+   "neural_score": null,
+   "risk_score": 77.489609,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Muy positivo",
+   "summary": "Seleccionada porque: Precio +16.0% sobre la MA(99) (119.13 vs 102.69); Precio +7.8% sobre la MA(25); La MA(7) está por encima de la MA(25); La MA(25) está por encima de la MA(99); La MA(25) cruzó por encima de la MA(99) hace 14 sesiones; La MA(99) sube (+0.4% en 10 sesiones).",
+   "breakdown": {
+    "final_score": 73.9,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 35.7,
+     "news": 17.24,
+     "fundamental": 10.66,
+     "risk": 10.33
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 15,
+   "symbol": "VLTO",
+   "name": "Veralto",
+   "sector": "Industrials",
+   "price": 119.739998,
+   "change_1d": -0.002582,
+   "final_score": 73.9,
+   "statistical_score": 77.095154,
+   "news_score": 75.8,
+   "fundamental_score": 59.0,
+   "neural_score": null,
+   "risk_score": 82.248634,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Muy positivo",
+   "summary": "Seleccionada porque: Precio +17.3% sobre la MA(99) (119.74 vs 102.12); Precio +2.1% sobre la MA(25); La MA(7) está por encima de la MA(25); La MA(25) está por encima de la MA(99); La MA(99) sube (+2.7% en 10 sesiones); Rentabilidad de 3 meses +22.5%.",
+   "breakdown": {
+    "final_score": 73.9,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 35.98,
+     "news": 15.16,
+     "fundamental": 11.8,
+     "risk": 10.97
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 22,
+   "symbol": "AMGN",
+   "name": "Amgen",
+   "sector": "Health Care",
+   "price": 477.519989,
+   "change_1d": -0.010116,
+   "final_score": 73.5,
+   "statistical_score": 75.299637,
+   "news_score": 82.0,
+   "fundamental_score": 61.4,
+   "neural_score": null,
+   "risk_score": 72.662094,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Muy positivo",
+   "summary": "Seleccionada porque: Precio +13.4% sobre la MA(99) (477.52 vs 421.04); Precio +3.5% sobre la MA(25); La MA(7) está por encima de la MA(25); La MA(25) está por encima de la MA(99); La MA(7) cruzó por encima de la MA(25) hace 2 sesiones; La MA(99) sube (+2.5% en 10 sesiones).",
+   "breakdown": {
+    "final_score": 73.5,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 35.14,
+     "news": 16.4,
+     "fundamental": 12.28,
+     "risk": 9.69
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 24,
+   "symbol": "AEP",
+   "name": "American Electric Power",
+   "sector": "Utilities",
+   "price": 130.300003,
+   "change_1d": 7.7e-05,
+   "final_score": 73.4,
+   "statistical_score": 72.489388,
+   "news_score": 90.9,
+   "fundamental_score": 52.3,
+   "neural_score": null,
+   "risk_score": 81.637543,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Muy positivo",
+   "summary": "Seleccionada porque: Precio +4.4% sobre la MA(99) (130.30 vs 124.84); Precio +1.9% sobre la MA(25); La MA(7) está por encima de la MA(25); La MA(25) está por encima de la MA(99); La MA(7) cruzó por encima de la MA(25) hace 1 sesiones; La MA(25) cruzó por encima de la MA(99) hace 17 sesiones.",
+   "breakdown": {
+    "final_score": 73.4,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 33.83,
+     "news": 18.18,
+     "fundamental": 10.46,
+     "risk": 10.89
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 43,
+   "symbol": "BDX",
+   "name": "Becton Dickinson",
+   "sector": "Health Care",
+   "price": 215.119995,
+   "change_1d": -0.003382,
+   "final_score": 72.6,
+   "statistical_score": 77.32814,
+   "news_score": 72.2,
+   "fundamental_score": 56.8,
+   "neural_score": null,
+   "risk_score": 80.362755,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Muy positivo",
+   "summary": "Seleccionada porque: Precio +14.3% sobre la MA(99) (215.12 vs 188.24); Precio +1.2% sobre la MA(25); La MA(7) está por encima de la MA(25); La MA(25) está por encima de la MA(99); La MA(99) sube (+3.5% en 10 sesiones); Rentabilidad de 3 meses +15.3%.",
+   "breakdown": {
+    "final_score": 72.6,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 36.09,
+     "news": 14.44,
+     "fundamental": 11.36,
+     "risk": 10.72
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 45,
+   "symbol": "ALLE",
+   "name": "Allegion",
+   "sector": "Industrials",
+   "price": 192.740005,
+   "change_1d": 0.005006,
+   "final_score": 72.4,
+   "statistical_score": 73.526764,
+   "news_score": 72.0,
+   "fundamental_score": 65.4,
+   "neural_score": null,
+   "risk_score": 79.548691,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Muy positivo",
+   "summary": "Seleccionada porque: Precio +16.6% sobre la MA(99) (192.74 vs 165.32); Precio +1.7% sobre la MA(25); La MA(7) está por encima de la MA(25); La MA(25) está por encima de la MA(99); La MA(99) sube (+3.3% en 10 sesiones); Rentabilidad de 3 meses +24.3%.",
+   "breakdown": {
+    "final_score": 72.4,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 34.31,
+     "news": 14.4,
+     "fundamental": 13.08,
+     "risk": 10.61
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 46,
+   "symbol": "EVRG",
+   "name": "Evergy",
+   "sector": "Utilities",
+   "price": 88.260002,
+   "change_1d": 0.000907,
+   "final_score": 72.3,
+   "statistical_score": 73.890602,
+   "news_score": 77.4,
+   "fundamental_score": 53.6,
+   "neural_score": null,
+   "risk_score": 87.320709,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Muy positivo",
+   "summary": "Seleccionada porque: Precio +6.7% sobre la MA(99) (88.26 vs 82.69); Precio +1.7% sobre la MA(25); La MA(7) está por encima de la MA(25); La MA(25) está por encima de la MA(99); La MA(25) cruzó por encima de la MA(99) hace 20 sesiones; La MA(99) sube (+0.3% en 10 sesiones).",
+   "breakdown": {
+    "final_score": 72.3,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 34.48,
+     "news": 15.48,
+     "fundamental": 10.72,
+     "risk": 11.64
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 48,
+   "symbol": "WEC",
+   "name": "WEC Energy Group",
+   "sector": "Utilities",
+   "price": 119.330002,
+   "change_1d": 0.004884,
+   "final_score": 72.2,
+   "statistical_score": 71.89296,
+   "news_score": 81.0,
+   "fundamental_score": 55.1,
+   "neural_score": null,
+   "risk_score": 85.78479,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Muy positivo",
+   "summary": "Seleccionada porque: Precio +9.6% sobre la MA(99) (119.33 vs 108.87); Precio +2.1% sobre la MA(25); La MA(7) está por encima de la MA(25); La MA(25) está por encima de la MA(99); La MA(25) cruzó por encima de la MA(99) hace 19 sesiones; La MA(99) sube (+0.4% en 10 sesiones).",
+   "breakdown": {
+    "final_score": 72.2,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 33.55,
+     "news": 16.2,
+     "fundamental": 11.02,
+     "risk": 11.44
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 51,
+   "symbol": "COST",
+   "name": "Costco",
+   "sector": "Consumer Staples",
+   "price": 1095.26001,
+   "change_1d": 0.004558,
+   "final_score": 72.0,
+   "statistical_score": 75.607063,
+   "news_score": 70.8,
+   "fundamental_score": 57.1,
+   "neural_score": null,
+   "risk_score": 83.957504,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Muy positivo",
+   "summary": "Seleccionada porque: Precio +15.2% sobre la MA(99) (1095.26 vs 951.03); Precio +3.9% sobre la MA(25); La MA(7) está por encima de la MA(25); La MA(25) está por encima de la MA(99); La MA(99) sube (+1.9% en 10 sesiones); Rentabilidad de 3 meses +21.9%.",
+   "breakdown": {
+    "final_score": 72.0,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 35.28,
+     "news": 14.16,
+     "fundamental": 11.42,
+     "risk": 11.19
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 55,
+   "symbol": "CBOE",
+   "name": "Cboe Global Markets",
+   "sector": "Financials",
+   "price": 369.730011,
+   "change_1d": 0.002413,
+   "final_score": 71.8,
+   "statistical_score": 76.372734,
+   "news_score": 56.9,
+   "fundamental_score": 75.2,
+   "neural_score": null,
+   "risk_score": 72.840866,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Positivo",
+   "summary": "Seleccionada porque: Precio +20.3% sobre la MA(99) (369.73 vs 307.33); Precio +3.7% sobre la MA(25); La MA(7) está por encima de la MA(25); La MA(25) está por encima de la MA(99); La MA(99) sube (+3.3% en 10 sesiones); Rentabilidad de 3 meses +24.2%.",
+   "breakdown": {
+    "final_score": 71.8,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 35.64,
+     "news": 11.38,
+     "fundamental": 15.04,
+     "risk": 9.71
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 56,
+   "symbol": "EXR",
+   "name": "Extra Space Storage",
+   "sector": "Real Estate",
+   "price": 160.639999,
+   "change_1d": 0.008285,
+   "final_score": 71.8,
+   "statistical_score": 72.709282,
+   "news_score": 73.7,
+   "fundamental_score": 59.4,
+   "neural_score": null,
+   "risk_score": 83.994522,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Muy positivo",
+   "summary": "Seleccionada porque: Precio +10.8% sobre la MA(99) (160.64 vs 145.01); Precio +1.7% sobre la MA(25); La MA(7) está por encima de la MA(25); La MA(25) está por encima de la MA(99); La MA(25) cruzó por encima de la MA(99) hace 18 sesiones; La MA(99) sube (+1.0% en 10 sesiones).",
+   "breakdown": {
+    "final_score": 71.8,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 33.93,
+     "news": 14.74,
+     "fundamental": 11.88,
+     "risk": 11.2
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 59,
+   "symbol": "XEL",
+   "name": "Xcel Energy",
+   "sector": "Utilities",
+   "price": 82.410004,
+   "change_1d": 0.004755,
+   "final_score": 71.8,
+   "statistical_score": 71.161469,
+   "news_score": 78.7,
+   "fundamental_score": 56.6,
+   "neural_score": null,
+   "risk_score": 86.798805,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Muy positivo",
+   "summary": "Seleccionada porque: Precio +7.2% sobre la MA(99) (82.41 vs 76.90); Precio +2.3% sobre la MA(25); La MA(7) está por encima de la MA(25); La MA(25) está por encima de la MA(99); La MA(25) cruzó por encima de la MA(99) hace 17 sesiones; La MA(99) sube (+0.2% en 10 sesiones).",
+   "breakdown": {
+    "final_score": 71.8,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 33.21,
+     "news": 15.74,
+     "fundamental": 11.32,
+     "risk": 11.57
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 60,
+   "symbol": "MSI",
+   "name": "Motorola Solutions",
+   "sector": "Information Technology",
+   "price": 565.669983,
+   "change_1d": 0.009909,
+   "final_score": 71.7,
+   "statistical_score": 75.322594,
+   "news_score": 76.9,
+   "fundamental_score": 52.4,
+   "neural_score": null,
+   "risk_score": 80.426437,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Muy positivo",
+   "summary": "Seleccionada porque: Precio +19.4% sobre la MA(99) (565.67 vs 473.95); Precio +7.7% sobre la MA(25); La MA(7) está por encima de la MA(25); La MA(25) está por encima de la MA(99); La MA(99) sube (+2.7% en 10 sesiones); Rentabilidad de 3 meses +20.1%.",
+   "breakdown": {
+    "final_score": 71.7,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 35.15,
+     "news": 15.38,
+     "fundamental": 10.48,
+     "risk": 10.72
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 61,
+   "symbol": "SPG",
+   "name": "Simon Property Group",
+   "sector": "Real Estate",
+   "price": 230.539993,
+   "change_1d": -0.000607,
+   "final_score": 71.7,
+   "statistical_score": 71.846779,
+   "news_score": 71.5,
+   "fundamental_score": 64.0,
+   "neural_score": null,
+   "risk_score": 82.742065,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Muy positivo",
+   "summary": "Seleccionada porque: Precio +6.5% sobre la MA(99) (230.54 vs 216.50); Precio +0.6% sobre la MA(25); La MA(7) está por encima de la MA(25); La MA(25) está por encima de la MA(99); La MA(25) cruzó por encima de la MA(99) hace 14 sesiones; La MA(99) sube (+0.5% en 10 sesiones).",
+   "breakdown": {
+    "final_score": 71.7,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 33.53,
+     "news": 14.3,
+     "fundamental": 12.8,
+     "risk": 11.03
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 68,
+   "symbol": "PG",
+   "name": "Procter & Gamble",
+   "sector": "Consumer Staples",
+   "price": 175.149994,
+   "change_1d": 0.004761,
+   "final_score": 71.5,
+   "statistical_score": 76.104675,
+   "news_score": 65.2,
+   "fundamental_score": 57.9,
+   "neural_score": null,
+   "risk_score": 85.059067,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Muy positivo",
+   "summary": "Seleccionada porque: Precio +14.6% sobre la MA(99) (175.15 vs 152.86); Precio +3.6% sobre la MA(25); La MA(7) está por encima de la MA(25); La MA(25) está por encima de la MA(99); La MA(99) sube (+1.7% en 10 sesiones); Rentabilidad de 3 meses +20.0%.",
+   "breakdown": {
+    "final_score": 71.5,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 35.52,
+     "news": 13.04,
+     "fundamental": 11.58,
+     "risk": 11.34
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 69,
+   "symbol": "PSA",
+   "name": "Public Storage",
+   "sector": "Real Estate",
+   "price": 334.959991,
+   "change_1d": 0.002994,
+   "final_score": 71.5,
+   "statistical_score": 72.272545,
+   "news_score": 76.7,
+   "fundamental_score": 57.5,
+   "neural_score": null,
+   "risk_score": 82.310516,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Muy positivo",
+   "summary": "Seleccionada porque: Precio +7.4% sobre la MA(99) (334.96 vs 311.98); Precio +0.6% sobre la MA(25); La MA(7) está por encima de la MA(25); La MA(25) está por encima de la MA(99); La MA(25) cruzó por encima de la MA(99) hace 16 sesiones; La MA(99) sube (+0.4% en 10 sesiones).",
+   "breakdown": {
+    "final_score": 71.5,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 33.73,
+     "news": 15.34,
+     "fundamental": 11.5,
+     "risk": 10.97
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 70,
+   "symbol": "CPAY",
+   "name": "Corpay",
+   "sector": "Financials",
+   "price": 463.549988,
+   "change_1d": 0.001253,
+   "final_score": 71.4,
+   "statistical_score": 74.798004,
+   "news_score": 65.7,
+   "fundamental_score": 69.3,
+   "neural_score": null,
+   "risk_score": 71.49778,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Muy positivo",
+   "summary": "Seleccionada porque: Precio +13.0% sobre la MA(99) (463.55 vs 410.28); Precio +4.4% sobre la MA(25); La MA(7) está por encima de la MA(25); La MA(25) está por encima de la MA(99); La MA(99) sube (+2.4% en 10 sesiones); Rentabilidad de 3 meses +10.5%.",
+   "breakdown": {
+    "final_score": 71.4,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 34.91,
+     "news": 13.14,
+     "fundamental": 13.86,
+     "risk": 9.53
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 77,
+   "symbol": "DD",
+   "name": "DuPont",
+   "sector": "Industrials",
+   "price": 160.270004,
+   "change_1d": 0.022065,
+   "final_score": 71.0,
+   "statistical_score": 76.620781,
+   "news_score": 67.7,
+   "fundamental_score": 60.5,
+   "neural_score": null,
+   "risk_score": 71.766861,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Muy positivo",
+   "summary": "Seleccionada porque: Precio +15.9% sobre la MA(99) (160.27 vs 138.33); Precio +6.3% sobre la MA(25); La MA(7) está por encima de la MA(25); La MA(25) está por encima de la MA(99); La MA(25) cruzó por encima de la MA(99) hace 18 sesiones; La MA(99) sube (+1.3% en 10 sesiones).",
+   "breakdown": {
+    "final_score": 71.0,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 35.76,
+     "news": 13.54,
+     "fundamental": 12.1,
+     "risk": 9.57
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 81,
+   "symbol": "ECL",
+   "name": "Ecolab",
+   "sector": "Materials",
+   "price": 312.299988,
+   "change_1d": 0.006024,
+   "final_score": 70.9,
+   "statistical_score": 73.349525,
+   "news_score": 76.6,
+   "fundamental_score": 54.0,
+   "neural_score": null,
+   "risk_score": 79.075638,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Muy positivo",
+   "summary": "Seleccionada porque: Precio +9.1% sobre la MA(99) (312.30 vs 286.14); Precio +2.1% sobre la MA(25); La MA(7) está por encima de la MA(25); La MA(25) está por encima de la MA(99); La MA(99) sube (+1.1% en 10 sesiones); Rentabilidad de 3 meses +12.2%.",
+   "breakdown": {
+    "final_score": 70.9,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 34.23,
+     "news": 15.32,
+     "fundamental": 10.8,
+     "risk": 10.54
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  }
+ ],
+ "events": [
+  {
+   "type": "closed",
+   "trade_id": "T00030",
+   "symbol": "EXPD",
+   "date": "2026-12-03",
+   "price": 207.94,
+   "reason": "Fin del periodo de mantenimiento",
+   "return": 0.038401
+  },
+  {
+   "type": "closed",
+   "trade_id": "T00031",
+   "symbol": "MAR",
+   "date": "2026-12-03",
+   "price": 424.05,
+   "reason": "Fin del periodo de mantenimiento",
+   "return": -0.015464
+  },
+  {
+   "type": "signal",
+   "trade_id": "T00053",
+   "symbol": "MA",
+   "date": "2026-12-03",
+   "price": 666.83,
+   "final_score": 76.1
+  },
+  {
+   "type": "signal",
+   "trade_id": "T00054",
+   "symbol": "V",
+   "date": "2026-12-03",
+   "price": 430.33,
+   "final_score": 75.7
+  }
+ ],
+ "ranking_weights": {
+  "statistical": 0.35,
+  "news": 0.15,
+  "fundamental": 0.15,
+  "neural": 0.25,
+  "risk": 0.1
+ }
+}
