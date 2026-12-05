@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-03",
- "generated_at": "2026-12-04T11:04:54+00:00",
+ "as_of": "2026-12-04",
+ "generated_at": "2026-12-05T03:41:00+00:00",
  "checked": 507,
  "rejected": 6,
  "rejected_symbols": {
@@ -8,19 +8,19 @@
    "historial insuficiente (1 sesiones < 300)"
   ],
   "FDXF": [
-   "historial insuficiente (133 sesiones < 300)"
+   "historial insuficiente (134 sesiones < 300)"
   ],
   "HONA": [
-   "historial insuficiente (120 sesiones < 300)"
+   "historial insuficiente (121 sesiones < 300)"
   ],
   "Q": [
-   "historial insuficiente (278 sesiones < 300)"
+   "historial insuficiente (279 sesiones < 300)"
   ],
   "TECH": [
    "historial insuficiente (1 sesiones < 300)"
   ],
   "VYLR": [
-   "historial insuficiente (45 sesiones < 300)"
+   "historial insuficiente (46 sesiones < 300)"
   ]
  },
  "reports": {
@@ -36,8 +36,8 @@
    "zero_volume_days": 0,
    "missing_ratio": 0.0,
    "max_gap_sessions": 0,
-   "first_date": "2026-12-03",
-   "last_date": "2026-12-03",
+   "first_date": "2026-12-04",
+   "last_date": "2026-12-04",
    "usable_for_training": false,
    "usable_for_signals": false,
    "issues": [
@@ -46,8 +46,8 @@
   },
   "FDXF": {
    "symbol": "FDXF",
-   "rows_in": 133,
-   "rows_out": 133,
+   "rows_in": 134,
+   "rows_out": 134,
    "duplicates_removed": 0,
    "invalid_rows_removed": 0,
    "ohlc_fixed": 0,
@@ -57,17 +57,17 @@
    "missing_ratio": 0.0,
    "max_gap_sessions": 0,
    "first_date": "2026-05-27",
-   "last_date": "2026-12-03",
+   "last_date": "2026-12-04",
    "usable_for_training": false,
    "usable_for_signals": false,
    "issues": [
-    "historial insuficiente (133 sesiones < 300)"
+    "historial insuficiente (134 sesiones < 300)"
    ]
   },
   "HONA": {
    "symbol": "HONA",
-   "rows_in": 120,
-   "rows_out": 120,
+   "rows_in": 121,
+   "rows_out": 121,
    "duplicates_removed": 0,
    "invalid_rows_removed": 0,
    "ohlc_fixed": 0,
@@ -77,17 +77,17 @@
    "missing_ratio": 0.0,
    "max_gap_sessions": 0,
    "first_date": "2026-06-15",
-   "last_date": "2026-12-03",
+   "last_date": "2026-12-04",
    "usable_for_training": false,
    "usable_for_signals": false,
    "issues": [
-    "historial insuficiente (120 sesiones < 300)"
+    "historial insuficiente (121 sesiones < 300)"
    ]
   },
   "Q": {
    "symbol": "Q",
-   "rows_in": 278,
-   "rows_out": 278,
+   "rows_in": 279,
+   "rows_out": 279,
    "duplicates_removed": 0,
    "invalid_rows_removed": 0,
    "ohlc_fixed": 0,
@@ -97,11 +97,11 @@
    "missing_ratio": 0.0,
    "max_gap_sessions": 0,
    "first_date": "2025-10-27",
-   "last_date": "2026-12-03",
+   "last_date": "2026-12-04",
    "usable_for_training": false,
    "usable_for_signals": false,
    "issues": [
-    "historial insuficiente (278 sesiones < 300)"
+    "historial insuficiente (279 sesiones < 300)"
    ]
   },
   "TECH": {
@@ -126,8 +126,8 @@
   },
   "VYLR": {
    "symbol": "VYLR",
-   "rows_in": 45,
-   "rows_out": 45,
+   "rows_in": 46,
+   "rows_out": 46,
    "duplicates_removed": 0,
    "invalid_rows_removed": 0,
    "ohlc_fixed": 0,
@@ -137,11 +137,11 @@
    "missing_ratio": 0.0,
    "max_gap_sessions": 0,
    "first_date": "2026-10-01",
-   "last_date": "2026-12-03",
+   "last_date": "2026-12-04",
    "usable_for_training": false,
    "usable_for_signals": false,
    "issues": [
-    "historial insuficiente (45 sesiones < 300)"
+    "historial insuficiente (46 sesiones < 300)"
    ]
   }
  }
