@@ -13,7 +13,6 @@ ADP,Automatic Data Processing,Industrials,Human Resource & Employment Services,S
 ADSK,Autodesk,Information Technology,Application Software,S&P 500
 AEE,Ameren,Utilities,Multi-Utilities,S&P 500
 AEP,American Electric Power,Utilities,Electric Utilities,S&P 500
-AES,AES Corporation,Utilities,Independent Power Producers & Energy Traders,S&P 500
 AFL,Aflac,Financials,Life & Health Insurance,S&P 500
 AIG,American International Group,Financials,Multi-line Insurance,S&P 500
 AIZ,Assurant,Financials,Multi-line Insurance,S&P 500
@@ -389,6 +388,7 @@ REG,Regency Centers,Real Estate,Retail REITs,S&P 500
 REGN,Regeneron Pharmaceuticals,Health Care,Biotechnology,S&P 500
 RF,Regions Financial Corporation,Financials,Regional Banks,S&P 500
 RJF,Raymond James Financial,Financials,Investment Banking & Brokerage,S&P 500
+RKT,Rocket Companies,Financials,Commercial & Residential Mortgage Finance,S&P 500
 RL,Ralph Lauren Corporation,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",S&P 500
 RMD,ResMed,Health Care,Health Care Equipment,S&P 500
 ROK,Rockwell Automation,Industrials,Electrical Components & Equipment,S&P 500
@@ -406,6 +406,7 @@ SJM,J.M. Smucker Company (The),Consumer Staples,Packaged Foods & Meats,S&P 500
 SKYD,Skydance,Communication Services,Movies & Entertainment,S&P 500
 SLB,Schlumberger,Energy,Oil & Gas Equipment & Services,S&P 500
 SMCI,Supermicro,Information Technology,"Technology Hardware, Storage & Peripherals",S&P 500
+SN,SharkNinja,Consumer Discretionary,Household Appliances,S&P 500
 SNA,Snap-on,Industrials,Industrial Machinery & Supplies & Components,S&P 500
 SNDK,Sandisk,Information Technology,"Technology Hardware, Storage & Peripherals",S&P 500
 SNPS,Synopsys,Information Technology,Application Software,S&P 500
@@ -428,7 +429,6 @@ SYY,Sysco,Consumer Staples,Food Distributors,S&P 500
 T,AT&T,Communication Services,Integrated Telecommunication Services,S&P 500
 TDG,TransDigm Group,Industrials,Aerospace & Defense,S&P 500
 TDY,Teledyne Technologies,Information Technology,Electronic Equipment & Instruments,S&P 500
-TECH,Bio-Techne,Health Care,Life Sciences Tools & Services,S&P 500
 TEL,TE Connectivity,Information Technology,Electronic Manufacturing Services,S&P 500
 TER,Teradyne,Information Technology,Semiconductor Materials & Equipment,S&P 500
 TFC,Truist Financial,Financials,Diversified Banks,S&P 500
