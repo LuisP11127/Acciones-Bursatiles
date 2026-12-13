@@ -1,24 +1,24 @@
 {
  "task": "model_training",
- "started_at": "2026-12-05T20:52:33+00:00",
- "finished_at": "2026-12-05T21:05:54+00:00",
+ "started_at": "2026-12-13T04:53:49+00:00",
+ "finished_at": "2026-12-13T05:02:13+00:00",
  "counters": {
   "symbols_updated": 507,
   "symbols_stale": 0,
   "symbols_failed": 0,
-  "symbols_rejected_quality": 6,
-  "symbols_analyzed": 497
+  "symbols_rejected_quality": 4,
+  "symbols_analyzed": 499
  },
  "info": {
   "universe_size": 503,
-  "dataset_rows": 1995811,
-  "dataset_labeled_samples": 1819270,
-  "dataset_symbols": 497,
-  "backtest_period": "2019-01-02 → 2026-11-05",
-  "candidate_version": "model_v010",
+  "dataset_rows": 2000738,
+  "dataset_labeled_samples": 1823688,
+  "dataset_symbols": 499,
+  "backtest_period": "2019-01-02 → 2026-11-12",
+  "candidate_version": "model_v011",
   "promoted": false,
   "production_version": null,
-  "oos_auc": 0.5195,
+  "oos_auc": 0.5278,
   "status": "ok"
  },
  "errors": [],
