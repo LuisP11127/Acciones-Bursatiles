@@ -1,0 +1,84 @@
+{
+ "as_of": "2026-12-15",
+ "generated_at": "2026-12-16T09:52:38+00:00",
+ "mode": "PAPER_TRADING",
+ "data_source": "yfinance",
+ "config_hash": "1ccbcd0069d0",
+ "features_version": "f1",
+ "model": {
+  "available": false,
+  "version": null,
+  "reason": "No hay modelo neuronal en producción todavía.",
+  "base_rate": null,
+  "threshold": null
+ },
+ "universe_size": 503,
+ "symbols_analyzed": 499,
+ "symbols_eligible": 1,
+ "symbols_skipped": 4,
+ "deep_analyzed": 21,
+ "news_providers": [
+  "yahoo",
+  "google_rss",
+  "finnhub"
+ ],
+ "market": [
+  {
+   "symbol": "SPY",
+   "price": 697.429993,
+   "change_1d": -0.011144,
+   "ret21": -0.078838,
+   "ret63": -0.07688,
+   "ma7": 714.935713,
+   "ma25": 728.913198,
+   "ma99": 755.031035,
+   "rsi14": 34.107294,
+   "trend": "Bajista"
+  },
+  {
+   "symbol": "QQQ",
+   "price": 631.799988,
+   "change_1d": -0.013691,
+   "ret21": -0.081913,
+   "ret63": -0.10231,
+   "ma7": 643.851414,
+   "ma25": 655.673596,
+   "ma99": 701.462724,
+   "rsi14": 40.668153,
+   "trend": "Bajista"
+  },
+  {
+   "symbol": "DIA",
+   "price": 485.309998,
+   "change_1d": -0.009996,
+   "ret21": -0.070089,
+   "ret63": -0.065524,
+   "ma7": 499.171426,
+   "ma25": 505.843929,
+   "ma99": 518.591934,
+   "rsi14": 33.654149,
+   "trend": "Bajista"
+  },
+  {
+   "symbol": "IWM",
+   "price": 260.920013,
+   "change_1d": -0.008851,
+   "ret21": -0.062922,
+   "ret63": -0.084941,
+   "ma7": 268.352857,
+   "ma25": 271.676399,
+   "ma99": 283.215173,
+   "rsi14": 36.212165,
+   "trend": "Bajista"
+  }
+ ],
+ "opportunities": [],
+ "events": [],
+ "ranking_weights": {
+  "statistical": 0.35,
+  "news": 0.15,
+  "fundamental": 0.15,
+  "neural": 0.25,
+  "risk": 0.1
+ }
+}
