@@ -1,0 +1,290 @@
+{
+ "as_of": "2026-12-16",
+ "generated_at": "2026-12-17T02:23:51+00:00",
+ "mode": "PAPER_TRADING",
+ "data_source": "yfinance",
+ "config_hash": "1ccbcd0069d0",
+ "features_version": "f1",
+ "model": {
+  "available": false,
+  "version": null,
+  "reason": "No hay modelo neuronal en producción todavía.",
+  "base_rate": null,
+  "threshold": null
+ },
+ "universe_size": 503,
+ "symbols_analyzed": 499,
+ "symbols_eligible": 17,
+ "symbols_skipped": 4,
+ "deep_analyzed": 36,
+ "news_providers": [
+  "yahoo",
+  "google_rss",
+  "finnhub"
+ ],
+ "market": [
+  {
+   "symbol": "SPY",
+   "price": 696.150024,
+   "change_1d": 0.011008,
+   "ret21": -0.059193,
+   "ret63": -0.084869,
+   "ma7": 705.721427,
+   "ma25": 724.1976,
+   "ma99": 754.106145,
+   "rsi14": 36.124861,
+   "trend": "Bajista"
+  },
+  {
+   "symbol": "QQQ",
+   "price": 638.940002,
+   "change_1d": 0.019807,
+   "ret21": -0.034469,
+   "ret63": -0.107842,
+   "ma7": 639.122855,
+   "ma25": 652.127998,
+   "ma99": 700.546292,
+   "rsi14": 44.117471,
+   "trend": "Bajista"
+  },
+  {
+   "symbol": "DIA",
+   "price": 479.429993,
+   "change_1d": 0.003916,
+   "ret21": -0.06926,
+   "ret63": -0.071717,
+   "ma7": 491.315709,
+   "ma25": 502.367636,
+   "ma99": 517.71827,
+   "rsi14": 31.859016,
+   "trend": "Bajista"
+  },
+  {
+   "symbol": "IWM",
+   "price": 258.540009,
+   "change_1d": 0.007678,
+   "ret21": -0.048917,
+   "ret63": -0.090535,
+   "ma7": 262.994642,
+   "ma25": 268.75074,
+   "ma99": 281.391515,
+   "rsi14": 36.577076,
+   "trend": "Bajista"
+  }
+ ],
+ "opportunities": [
+  {
+   "rank": 1,
+   "symbol": "YUM",
+   "name": "Yum! Brands",
+   "sector": "Consumer Discretionary",
+   "price": 164.990005,
+   "change_1d": -0.020249,
+   "final_score": 73.0,
+   "statistical_score": 73.412842,
+   "news_score": 64.5,
+   "fundamental_score": 75.2,
+   "neural_score": null,
+   "risk_score": 80.761345,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Positivo",
+   "summary": "Seleccionada porque: Precio +8.7% sobre la MA(99) (164.99 vs 151.76); Precio +0.2% sobre la MA(25); La MA(7) está por encima de la MA(25); La MA(25) está por encima de la MA(99); La MA(99) sube (+1.4% en 10 sesiones); Rentabilidad de 3 meses +22.1%.",
+   "breakdown": {
+    "final_score": 73.0,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 34.26,
+     "news": 12.9,
+     "fundamental": 15.04,
+     "risk": 10.77
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 2,
+   "symbol": "WELL",
+   "name": "Welltower",
+   "sector": "Real Estate",
+   "price": 253.160004,
+   "change_1d": 0.007081,
+   "final_score": 69.6,
+   "statistical_score": 72.873535,
+   "news_score": 65.8,
+   "fundamental_score": 58.0,
+   "neural_score": null,
+   "risk_score": 81.401863,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Muy positivo",
+   "summary": "Seleccionada porque: Precio +6.6% sobre la MA(99) (253.16 vs 237.46); Precio +2.1% sobre la MA(25); La MA(7) está por encima de la MA(25); La MA(25) está por encima de la MA(99); La MA(99) sube (+0.4% en 10 sesiones); Rentabilidad de 3 meses +9.4%.",
+   "breakdown": {
+    "final_score": 69.6,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 34.01,
+     "news": 13.16,
+     "fundamental": 11.6,
+     "risk": 10.85
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 3,
+   "symbol": "WTW",
+   "name": "Willis Towers Watson",
+   "sector": "Financials",
+   "price": 342.0,
+   "change_1d": 0.018403,
+   "final_score": 67.3,
+   "statistical_score": 66.016609,
+   "news_score": 74.5,
+   "fundamental_score": 59.2,
+   "neural_score": null,
+   "risk_score": 73.359413,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Muy positivo",
+   "summary": "Seleccionada porque: Precio +4.7% sobre la MA(99) (342.00 vs 326.70); La MA(7) está por encima de la MA(25); La MA(25) está por encima de la MA(99); La MA(99) sube (+1.8% en 10 sesiones); Rentabilidad de 3 meses +10.3%; Supera al S&P 500 en +18.8 puntos en 3 meses.",
+   "breakdown": {
+    "final_score": 67.3,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 30.81,
+     "news": 14.9,
+     "fundamental": 11.84,
+     "risk": 9.78
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 4,
+   "symbol": "ZBH",
+   "name": "Zimmer Biomet",
+   "sector": "Health Care",
+   "price": 104.150002,
+   "change_1d": -0.004968,
+   "final_score": 63.8,
+   "statistical_score": 60.874496,
+   "news_score": 77.8,
+   "fundamental_score": 52.4,
+   "neural_score": null,
+   "risk_score": 70.203354,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Muy positivo",
+   "summary": "Seleccionada porque: Precio +5.5% sobre la MA(99) (104.15 vs 98.68); La MA(7) está por encima de la MA(25); La MA(25) está por encima de la MA(99); La MA(99) sube (+1.6% en 10 sesiones); Rentabilidad de 3 meses +10.8%; Supera al S&P 500 en +19.3 puntos en 3 meses.",
+   "breakdown": {
+    "final_score": 63.8,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 28.41,
+     "news": 15.56,
+     "fundamental": 10.48,
+     "risk": 9.36
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  }
+ ],
+ "events": [
+  {
+   "type": "opened",
+   "trade_id": "T00066",
+   "symbol": "YUM",
+   "date": "2026-12-15",
+   "price": 171.58
+  },
+  {
+   "type": "closed",
+   "trade_id": "T00056",
+   "symbol": "HST",
+   "date": "2026-12-15",
+   "price": 23.966,
+   "reason": "Stop-loss",
+   "return": -0.081838
+  },
+  {
+   "type": "signal",
+   "trade_id": "T00067",
+   "symbol": "WELL",
+   "date": "2026-12-16",
+   "price": 253.16,
+   "final_score": 69.6
+  }
+ ],
+ "ranking_weights": {
+  "statistical": 0.35,
+  "news": 0.15,
+  "fundamental": 0.15,
+  "neural": 0.25,
+  "risk": 0.1
+ }
+}
