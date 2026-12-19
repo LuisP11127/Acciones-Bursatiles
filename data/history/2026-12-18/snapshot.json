@@ -1,0 +1,110 @@
+{
+ "as_of": "2026-12-18",
+ "generated_at": "2026-12-19T01:17:48+00:00",
+ "mode": "PAPER_TRADING",
+ "data_source": "yfinance",
+ "config_hash": "1ccbcd0069d0",
+ "features_version": "f1",
+ "model": {
+  "available": false,
+  "version": null,
+  "reason": "No hay modelo neuronal en producción todavía.",
+  "base_rate": null,
+  "threshold": null
+ },
+ "universe_size": 503,
+ "symbols_analyzed": 499,
+ "symbols_eligible": 0,
+ "symbols_skipped": 4,
+ "deep_analyzed": 19,
+ "news_providers": [
+  "yahoo",
+  "google_rss",
+  "finnhub"
+ ],
+ "market": [
+  {
+   "symbol": "SPY",
+   "price": 719.140015,
+   "change_1d": 0.033024,
+   "ret21": -0.018158,
+   "ret63": -0.055863,
+   "ma7": 704.975717,
+   "ma25": 722.570801,
+   "ma99": 754.020154,
+   "rsi14": 47.994312,
+   "trend": "Bajista"
+  },
+  {
+   "symbol": "QQQ",
+   "price": 667.390015,
+   "change_1d": 0.044527,
+   "ret21": 0.015892,
+   "ret63": -0.073968,
+   "ma7": 641.645717,
+   "ma25": 651.208398,
+   "ma99": 700.610422,
+   "rsi14": 53.302504,
+   "trend": "Bajista"
+  },
+  {
+   "symbol": "DIA",
+   "price": 490.230011,
+   "change_1d": 0.022527,
+   "ret21": -0.032591,
+   "ret63": -0.048454,
+   "ma7": 488.845712,
+   "ma25": 501.022573,
+   "ma99": 517.487108,
+   "rsi14": 42.094139,
+   "trend": "Bajista"
+  },
+  {
+   "symbol": "IWM",
+   "price": 264.920013,
+   "change_1d": 0.024677,
+   "ret21": -0.011357,
+   "ret63": -0.063729,
+   "ma7": 262.355024,
+   "ma25": 268.069683,
+   "ma99": 281.171963,
+   "rsi14": 45.748056,
+   "trend": "Bajista"
+  }
+ ],
+ "opportunities": [],
+ "events": [
+  {
+   "type": "opened",
+   "trade_id": "T00067",
+   "symbol": "WELL",
+   "date": "2026-12-17",
+   "price": 251.4
+  },
+  {
+   "type": "closed",
+   "trade_id": "T00058",
+   "symbol": "LLY",
+   "date": "2026-12-17",
+   "price": 1315.554,
+   "reason": "Stop-loss",
+   "return": -0.081838
+  },
+  {
+   "type": "closed",
+   "trade_id": "T00065",
+   "symbol": "KMI",
+   "date": "2026-12-17",
+   "price": 31.22,
+   "reason": "Ruptura de tendencia (MA7 < MA25 y precio < MA99)",
+   "return": -0.011183
+  }
+ ],
+ "ranking_weights": {
+  "statistical": 0.35,
+  "news": 0.15,
+  "fundamental": 0.15,
+  "neural": 0.25,
+  "risk": 0.1
+ }
+}
