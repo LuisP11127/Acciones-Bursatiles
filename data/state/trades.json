@@ -3835,14 +3835,14 @@
    "max_drawdown": -0.060083,
    "holding_days": 17,
    "current_scores": {
-    "final_score": 68.5,
-    "statistical_score": 64.461021,
-    "news_score": 79.8,
+    "final_score": 69.7,
+    "statistical_score": 64.459511,
+    "news_score": 85.6,
     "fundamental_score": 59.2,
     "neural_score": null,
     "risk_score": 79.977173,
     "opportunity_probability": null,
-    "date": "2026-12-21"
+    "date": "2026-12-22"
    },
    "current_price": 115.68,
    "shares": 41.371187,
@@ -3918,14 +3918,14 @@
    "max_drawdown": -0.014827,
    "holding_days": 17,
    "current_scores": {
-    "final_score": 75.0,
+    "final_score": 75.9,
     "statistical_score": 77.562263,
-    "news_score": 70.3,
-    "fundamental_score": 70.7,
+    "news_score": 74.8,
+    "fundamental_score": 70.5,
     "neural_score": null,
     "risk_score": 79.648193,
     "opportunity_probability": null,
-    "date": "2026-12-21"
+    "date": "2026-12-22"
    },
    "current_price": 130.73,
    "shares": 38.309957,
@@ -4002,14 +4002,14 @@
    "max_drawdown": -0.05385,
    "holding_days": 16,
    "current_scores": {
-    "final_score": 68.1,
+    "final_score": 69.3,
     "statistical_score": 70.842247,
-    "news_score": 55.1,
-    "fundamental_score": 63.8,
+    "news_score": 61.4,
+    "fundamental_score": 63.6,
     "neural_score": null,
     "risk_score": 84.509247,
     "opportunity_probability": null,
-    "date": "2026-12-21"
+    "date": "2026-12-22"
    },
    "current_price": 577.74,
    "shares": 8.5688,
@@ -4168,14 +4168,14 @@
    "max_drawdown": -0.071916,
    "holding_days": 15,
    "current_scores": {
-    "final_score": 61.3,
+    "final_score": 62.6,
     "statistical_score": 52.677624,
-    "news_score": 65.8,
+    "news_score": 72.4,
     "fundamental_score": 64.3,
     "neural_score": null,
     "risk_score": 80.266174,
     "opportunity_probability": null,
-    "date": "2026-12-21"
+    "date": "2026-12-22"
    },
    "current_price": 219.53,
    "shares": 21.222108,
@@ -4249,14 +4249,14 @@
    "max_drawdown": 0.0,
    "holding_days": 15,
    "current_scores": {
-    "final_score": 76.6,
+    "final_score": 78.1,
     "statistical_score": 78.103523,
-    "news_score": 78.3,
-    "fundamental_score": 75.2,
+    "news_score": 86.0,
+    "fundamental_score": 75.1,
     "neural_score": null,
     "risk_score": 71.008423,
     "opportunity_probability": null,
-    "date": "2026-12-21"
+    "date": "2026-12-22"
    },
    "current_price": 368.13,
    "shares": 13.373461,
@@ -4422,14 +4422,14 @@
    "max_drawdown": -0.063233,
    "holding_days": 12,
    "current_scores": {
-    "final_score": 70.1,
+    "final_score": 72.0,
     "statistical_score": 68.71418,
-    "news_score": 71.5,
-    "fundamental_score": 65.1,
+    "news_score": 81.3,
+    "fundamental_score": 64.8,
     "neural_score": null,
     "risk_score": 80.640129,
     "opportunity_probability": null,
-    "date": "2026-12-21"
+    "date": "2026-12-22"
    },
    "current_price": 658.99,
    "shares": 7.349413,
@@ -4507,14 +4507,14 @@
    "max_drawdown": -0.051586,
    "holding_days": 12,
    "current_scores": {
-    "final_score": 76.9,
+    "final_score": 78.8,
     "statistical_score": 79.84388,
-    "news_score": 74.4,
-    "fundamental_score": 69.9,
+    "news_score": 84.0,
+    "fundamental_score": 69.7,
     "neural_score": null,
     "risk_score": 81.006371,
     "opportunity_probability": null,
-    "date": "2026-12-21"
+    "date": "2026-12-22"
    },
    "current_price": 432.7,
    "shares": 11.385001,
@@ -4590,14 +4590,14 @@
    "max_drawdown": -0.073903,
    "holding_days": 11,
    "current_scores": {
-    "final_score": 68.4,
+    "final_score": 65.8,
     "statistical_score": 63.741989,
-    "news_score": 71.6,
+    "news_score": 58.5,
     "fundamental_score": 69.8,
     "neural_score": null,
     "risk_score": 78.049919,
     "opportunity_probability": null,
-    "date": "2026-12-21"
+    "date": "2026-12-22"
    },
    "current_price": 1421.3101,
    "shares": 3.365882,
@@ -4755,14 +4755,14 @@
    "max_drawdown": -0.020994,
    "holding_days": 11,
    "current_scores": {
-    "final_score": 73.9,
-    "statistical_score": 78.200233,
-    "news_score": 68.2,
+    "final_score": 77.7,
+    "statistical_score": 78.086021,
+    "news_score": 87.4,
     "fundamental_score": 68.8,
     "neural_score": null,
     "risk_score": 74.743752,
     "opportunity_probability": null,
-    "date": "2026-12-21"
+    "date": "2026-12-22"
    },
    "current_price": 1029.86,
    "shares": 4.905546,
@@ -4926,14 +4926,14 @@
    "max_drawdown": -0.074484,
    "holding_days": 10,
    "current_scores": {
-    "final_score": 64.1,
+    "final_score": 68.4,
     "statistical_score": 58.38158,
-    "news_score": 63.0,
-    "fundamental_score": 70.8,
+    "news_score": 84.6,
+    "fundamental_score": 70.7,
     "neural_score": null,
     "risk_score": 75.97422,
     "opportunity_probability": null,
-    "date": "2026-12-21"
+    "date": "2026-12-22"
    },
    "current_price": 75.8,
    "shares": 63.552146,
@@ -5007,14 +5007,14 @@
    "max_drawdown": -0.055566,
    "holding_days": 9,
    "current_scores": {
-    "final_score": 72.3,
+    "final_score": 73.9,
     "statistical_score": 69.005875,
-    "news_score": 80.1,
-    "fundamental_score": 69.0,
+    "news_score": 88.2,
+    "fundamental_score": 68.9,
     "neural_score": null,
     "risk_score": 77.291733,
     "opportunity_probability": null,
-    "date": "2026-12-21"
+    "date": "2026-12-22"
    },
    "current_price": 199.27,
    "shares": 24.468351,
@@ -5088,14 +5088,14 @@
    "max_drawdown": -0.067193,
    "holding_days": 9,
    "current_scores": {
-    "final_score": 69.2,
+    "final_score": 69.1,
     "statistical_score": 69.866501,
-    "news_score": 80.2,
+    "news_score": 79.6,
     "fundamental_score": 53.5,
     "neural_score": null,
     "risk_score": 74.168388,
     "opportunity_probability": null,
-    "date": "2026-12-21"
+    "date": "2026-12-22"
    },
    "current_price": 112.34,
    "shares": 43.87991,
@@ -5169,14 +5169,14 @@
    "max_drawdown": -0.05679,
    "holding_days": 9,
    "current_scores": {
-    "final_score": 70.7,
-    "statistical_score": 67.324318,
-    "news_score": 72.2,
-    "fundamental_score": 69.2,
+    "final_score": 68.9,
+    "statistical_score": 67.288353,
+    "news_score": 63.8,
+    "fundamental_score": 69.1,
     "neural_score": null,
     "risk_score": 82.161034,
     "opportunity_probability": null,
-    "date": "2026-12-21"
+    "date": "2026-12-22"
    },
    "current_price": 313.81,
    "shares": 15.506711,
@@ -5252,14 +5252,14 @@
    "max_drawdown": -0.05667,
    "holding_days": 8,
    "current_scores": {
-    "final_score": 69.8,
+    "final_score": 71.1,
     "statistical_score": 68.129807,
-    "news_score": 74.1,
-    "fundamental_score": 62.0,
+    "news_score": 80.5,
+    "fundamental_score": 61.9,
     "neural_score": null,
     "risk_score": 81.098785,
     "opportunity_probability": null,
-    "date": "2026-12-21"
+    "date": "2026-12-22"
    },
    "current_price": 177.5,
    "shares": 27.207641,
@@ -5331,14 +5331,14 @@
    "max_drawdown": -0.034041,
    "holding_days": 8,
    "current_scores": {
-    "final_score": 73.0,
-    "statistical_score": 73.476997,
-    "news_score": 78.7,
-    "fundamental_score": 58.0,
+    "final_score": 72.8,
+    "statistical_score": 73.478828,
+    "news_score": 78.1,
+    "fundamental_score": 57.9,
     "neural_score": null,
     "risk_score": 85.163315,
     "opportunity_probability": null,
-    "date": "2026-12-21"
+    "date": "2026-12-22"
    },
    "current_price": 173.06,
    "shares": 28.341358,
@@ -5499,14 +5499,14 @@
    "max_drawdown": -0.055951,
    "holding_days": 5,
    "current_scores": {
-    "final_score": 65.4,
+    "final_score": 68.2,
     "statistical_score": 65.709007,
-    "news_score": 45.8,
+    "news_score": 60.0,
     "fundamental_score": 75.3,
     "neural_score": null,
     "risk_score": 78.89476,
     "opportunity_probability": null,
-    "date": "2026-12-21"
+    "date": "2026-12-22"
    },
    "current_price": 162.05,
    "shares": 28.191432,
@@ -5582,14 +5582,14 @@
    "max_drawdown": -0.004256,
    "holding_days": 3,
    "current_scores": {
-    "final_score": 72.2,
+    "final_score": 74.3,
     "statistical_score": 76.652992,
-    "news_score": 69.1,
+    "news_score": 79.6,
     "fundamental_score": 57.9,
     "neural_score": null,
     "risk_score": 82.518372,
     "opportunity_probability": null,
-    "date": "2026-12-21"
+    "date": "2026-12-22"
    },
    "current_price": 255.56,
    "shares": 18.844068,
@@ -5668,14 +5668,14 @@
    "max_drawdown": null,
    "holding_days": 0,
    "current_scores": {
-    "final_score": 78.3,
+    "final_score": 78.4,
     "statistical_score": 79.779373,
-    "news_score": 86.9,
-    "fundamental_score": 67.0,
+    "news_score": 87.6,
+    "fundamental_score": 66.8,
     "neural_score": null,
     "risk_score": 77.105606,
     "opportunity_probability": null,
-    "date": "2026-12-21"
+    "date": "2026-12-22"
    },
    "current_price": 112.269997
   },
@@ -5738,14 +5738,14 @@
    "max_drawdown": null,
    "holding_days": 0,
    "current_scores": {
-    "final_score": 75.0,
-    "statistical_score": 76.089424,
-    "news_score": 88.8,
+    "final_score": 76.5,
+    "statistical_score": 76.017998,
+    "news_score": 96.0,
     "fundamental_score": 63.5,
     "neural_score": null,
     "risk_score": 68.066826,
     "opportunity_probability": null,
-    "date": "2026-12-21"
+    "date": "2026-12-22"
    },
    "current_price": 138.990005
   },
@@ -5815,13 +5815,13 @@
    "holding_days": 0,
    "current_scores": {
     "final_score": 74.8,
-    "statistical_score": 78.845276,
+    "statistical_score": 78.863182,
     "news_score": 68.8,
-    "fundamental_score": 73.2,
+    "fundamental_score": 73.1,
     "neural_score": null,
     "risk_score": 72.026405,
     "opportunity_probability": null,
-    "date": "2026-12-21"
+    "date": "2026-12-22"
    },
    "current_price": 241.25
   }
