@@ -39,7 +39,6 @@ APH,Amphenol,Information Technology,Electronic Components,S&P 500
 APO,Apollo Global Management,Financials,Asset Management & Custody Banks,S&P 500
 APP,AppLovin,Communication Services,Advertising,S&P 500
 APTV,Aptiv,Consumer Discretionary,Automotive Parts & Equipment,S&P 500
-ARE,Alexandria Real Estate Equities,Real Estate,Office REITs,S&P 500
 ARES,Ares Management,Financials,Asset Management & Custody Banks,S&P 500
 ATO,Atmos Energy,Utilities,Gas Utilities,S&P 500
 AVGO,Broadcom,Information Technology,Semiconductors,S&P 500
@@ -281,6 +280,7 @@ LIN,Linde plc,Materials,Industrial Gases,S&P 500
 LITE,Lumentum,Information Technology,Communications Equipment,S&P 500
 LLY,Lilly (Eli),Health Care,Pharmaceuticals,S&P 500
 LMT,Lockheed Martin,Industrials,Aerospace & Defense,S&P 500
+LNG,Cheniere Energy,Energy,Oil & Gas Storage & Transportation,S&P 500
 LNT,Alliant Energy,Utilities,Electric Utilities,S&P 500
 LOW,Lowe's,Consumer Discretionary,Home Improvement Retail,S&P 500
 LRCX,Lam Research,Information Technology,Semiconductor Materials & Equipment,S&P 500
@@ -307,7 +307,6 @@ MLM,Martin Marietta Materials,Materials,Construction Materials,S&P 500
 MMM,3M,Industrials,Industrial Conglomerates,S&P 500
 MNST,Monster Beverage,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,S&P 500
 MO,Altria,Consumer Staples,Tobacco,S&P 500
-MOS,Mosaic Company (The),Materials,Fertilizers & Agricultural Chemicals,S&P 500
 MPC,Marathon Petroleum,Energy,Oil & Gas Refining & Marketing,S&P 500
 MPWR,Monolithic Power Systems,Information Technology,Semiconductors,S&P 500
 MRK,Merck & Co.,Health Care,Pharmaceuticals,S&P 500
@@ -391,6 +390,7 @@ RJF,Raymond James Financial,Financials,Investment Banking & Brokerage,S&P 500
 RKT,Rocket Companies,Financials,Commercial & Residential Mortgage Finance,S&P 500
 RL,Ralph Lauren Corporation,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",S&P 500
 RMD,ResMed,Health Care,Health Care Equipment,S&P 500
+ROIV,Roivant Sciences,Health Care,Biotechnology,S&P 500
 ROK,Rockwell Automation,Industrials,Electrical Components & Equipment,S&P 500
 ROL,"Rollins, Inc.",Industrials,Environmental & Facilities Services,S&P 500
 ROP,Roper Technologies,Information Technology,Electronic Equipment & Instruments,S&P 500
