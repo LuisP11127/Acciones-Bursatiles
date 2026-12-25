@@ -1,0 +1,1453 @@
+{
+ "as_of": "2026-12-24",
+ "generated_at": "2026-12-25T02:34:02+00:00",
+ "mode": "PAPER_TRADING",
+ "data_source": "yfinance",
+ "config_hash": "1ccbcd0069d0",
+ "features_version": "f1",
+ "model": {
+  "available": false,
+  "version": null,
+  "reason": "No hay modelo neuronal en producción todavía.",
+  "base_rate": null,
+  "threshold": null
+ },
+ "universe_size": 503,
+ "symbols_analyzed": 499,
+ "symbols_eligible": 72,
+ "symbols_skipped": 4,
+ "deep_analyzed": 60,
+ "news_providers": [
+  "yahoo",
+  "google_rss",
+  "finnhub"
+ ],
+ "market": [
+  {
+   "symbol": "SPY",
+   "price": 734.440002,
+   "change_1d": 0.007877,
+   "ret21": 0.020137,
+   "ret63": -0.039555,
+   "ma7": 717.004734,
+   "ma25": 718.135732,
+   "ma99": 750.777358,
+   "rsi14": 55.126424,
+   "trend": "Bajista"
+  },
+  {
+   "symbol": "QQQ",
+   "price": 677.26001,
+   "change_1d": 0.012059,
+   "ret21": 0.042105,
+   "ret63": -0.084547,
+   "ma7": 661.521694,
+   "ma25": 650.837109,
+   "ma99": 698.515872,
+   "rsi14": 55.797526,
+   "trend": "Bajista"
+  },
+  {
+   "symbol": "DIA",
+   "price": 500.170013,
+   "change_1d": 0.006135,
+   "ret21": 0.011161,
+   "ret63": -0.020828,
+   "ma7": 490.552926,
+   "ma25": 496.999443,
+   "ma99": 515.142937,
+   "rsi14": 50.897108,
+   "trend": "Bajista"
+  },
+  {
+   "symbol": "IWM",
+   "price": 266.769989,
+   "change_1d": 0.004481,
+   "ret21": 0.007948,
+   "ret63": -0.049024,
+   "ma7": 263.825714,
+   "ma25": 266.998292,
+   "ma99": 280.089835,
+   "rsi14": 48.317548,
+   "trend": "Bajista"
+  }
+ ],
+ "opportunities": [
+  {
+   "rank": 1,
+   "symbol": "ABNB",
+   "name": "Airbnb",
+   "sector": "Consumer Discretionary",
+   "price": 184.619995,
+   "change_1d": 0.005555,
+   "final_score": 73.9,
+   "statistical_score": 75.575333,
+   "news_score": 75.7,
+   "fundamental_score": 69.4,
+   "neural_score": null,
+   "risk_score": 72.081093,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Muy positivo",
+   "summary": "Seleccionada porque: Precio +5.1% sobre la MA(99) (184.62 vs 175.63); Precio +1.7% sobre la MA(25); La MA(7) está por encima de la MA(25); La MA(25) está por encima de la MA(99); La MA(99) sube (+2.1% en 10 sesiones); Rentabilidad de 3 meses +17.2%.",
+   "breakdown": {
+    "final_score": 73.9,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 35.27,
+     "news": 15.14,
+     "fundamental": 13.88,
+     "risk": 9.61
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 2,
+   "symbol": "FOX",
+   "name": "Fox Corporation (Class B)",
+   "sector": "Communication Services",
+   "price": 66.169998,
+   "change_1d": 0.017374,
+   "final_score": 72.2,
+   "statistical_score": 77.39447,
+   "news_score": 56.6,
+   "fundamental_score": 73.2,
+   "neural_score": null,
+   "risk_score": 75.971809,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Positivo",
+   "summary": "Seleccionada porque: Precio +11.9% sobre la MA(99) (66.17 vs 59.15); Precio +7.8% sobre la MA(25); La MA(7) está por encima de la MA(25); La MA(25) está por encima de la MA(99); La MA(99) sube (+2.1% en 10 sesiones); Rentabilidad de 3 meses +17.0%.",
+   "breakdown": {
+    "final_score": 72.2,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 36.12,
+     "news": 11.32,
+     "fundamental": 14.64,
+     "risk": 10.13
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 3,
+   "symbol": "FOXA",
+   "name": "Fox Corporation (Class A)",
+   "sector": "Communication Services",
+   "price": 74.129997,
+   "change_1d": 0.018549,
+   "final_score": 71.8,
+   "statistical_score": 72.945404,
+   "news_score": 67.5,
+   "fundamental_score": 70.7,
+   "neural_score": null,
+   "risk_score": 75.732162,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Muy positivo",
+   "summary": "Seleccionada porque: Precio +11.9% sobre la MA(99) (74.13 vs 66.24); Precio +8.1% sobre la MA(25); La MA(7) está por encima de la MA(25); La MA(25) está por encima de la MA(99); La MA(99) sube (+2.1% en 10 sesiones); Rentabilidad de 3 meses +17.5%.",
+   "breakdown": {
+    "final_score": 71.8,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 34.04,
+     "news": 13.5,
+     "fundamental": 14.14,
+     "risk": 10.1
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 4,
+   "symbol": "VLTO",
+   "name": "Veralto",
+   "sector": "Industrials",
+   "price": 117.650002,
+   "change_1d": 0.011434,
+   "final_score": 71.1,
+   "statistical_score": 69.616577,
+   "news_score": 79.4,
+   "fundamental_score": 59.1,
+   "neural_score": null,
+   "risk_score": 82.090614,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Muy positivo",
+   "summary": "Seleccionada porque: Precio +11.5% sobre la MA(99) (117.65 vs 105.51); Precio +0.2% sobre la MA(25); La MA(25) está por encima de la MA(99); La MA(99) sube (+2.0% en 10 sesiones); Rentabilidad de 3 meses +21.3%; Supera al S&P 500 en +25.2 puntos en 3 meses.",
+   "breakdown": {
+    "final_score": 71.1,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 32.49,
+     "news": 15.88,
+     "fundamental": 11.82,
+     "risk": 10.95
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 5,
+   "symbol": "ANET",
+   "name": "Arista Networks",
+   "sector": "Information Technology",
+   "price": 234.539993,
+   "change_1d": 0.01169,
+   "final_score": 70.8,
+   "statistical_score": 70.21624,
+   "news_score": 78.1,
+   "fundamental_score": 73.7,
+   "neural_score": null,
+   "risk_score": 57.160244,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Muy positivo",
+   "summary": "Seleccionada porque: Precio +20.8% sobre la MA(99) (234.54 vs 194.12); Precio +19.0% sobre la MA(25); La MA(7) está por encima de la MA(25); La MA(25) está por encima de la MA(99); La MA(25) cruzó por encima de la MA(99) hace 2 sesiones; La MA(99) sube (+2.0% en 10 sesiones).",
+   "breakdown": {
+    "final_score": 70.8,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 32.77,
+     "news": 15.62,
+     "fundamental": 14.74,
+     "risk": 7.62
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 6,
+   "symbol": "CVNA",
+   "name": "Carvana",
+   "sector": "Consumer Discretionary",
+   "price": 80.650002,
+   "change_1d": -0.010308,
+   "final_score": 69.9,
+   "statistical_score": 72.660599,
+   "news_score": 69.4,
+   "fundamental_score": 69.9,
+   "neural_score": null,
+   "risk_score": 60.718918,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Muy positivo",
+   "summary": "Seleccionada porque: Precio +16.1% sobre la MA(99) (80.65 vs 69.47); Precio +8.6% sobre la MA(25); La MA(7) está por encima de la MA(25); La MA(25) está por encima de la MA(99); La MA(99) sube (+2.2% en 10 sesiones); Rentabilidad de 3 meses +24.0%.",
+   "breakdown": {
+    "final_score": 69.9,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 33.91,
+     "news": 13.88,
+     "fundamental": 13.98,
+     "risk": 8.1
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 7,
+   "symbol": "SN",
+   "name": "SharkNinja",
+   "sector": "Consumer Discretionary",
+   "price": 245.929993,
+   "change_1d": 0.005191,
+   "final_score": 69.8,
+   "statistical_score": 78.944748,
+   "news_score": 58.8,
+   "fundamental_score": 66.5,
+   "neural_score": null,
+   "risk_score": 59.379665,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Positivo",
+   "summary": "Seleccionada porque: Precio +21.0% sobre la MA(99) (245.93 vs 203.30); Precio +1.3% sobre la MA(25); La MA(7) está por encima de la MA(25); La MA(25) está por encima de la MA(99); La MA(99) sube (+4.4% en 10 sesiones); Rentabilidad de 3 meses +38.4%.",
+   "breakdown": {
+    "final_score": 69.8,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 36.84,
+     "news": 11.76,
+     "fundamental": 13.3,
+     "risk": 7.92
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 8,
+   "symbol": "INVH",
+   "name": "Invitation Homes",
+   "sector": "Real Estate",
+   "price": 28.290001,
+   "change_1d": 0.019459,
+   "final_score": 68.6,
+   "statistical_score": 64.379066,
+   "news_score": 73.7,
+   "fundamental_score": 64.5,
+   "neural_score": null,
+   "risk_score": 81.929367,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Muy positivo",
+   "summary": "Seleccionada porque: Precio +2.7% sobre la MA(99) (28.29 vs 27.54); Precio +3.5% sobre la MA(25); La MA(7) está por encima de la MA(25); La MA(7) cruzó por encima de la MA(25) hace 1 sesiones; Rentabilidad de 3 meses +6.3%; Supera al S&P 500 en +10.2 puntos en 3 meses.",
+   "breakdown": {
+    "final_score": 68.6,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 30.04,
+     "news": 14.74,
+     "fundamental": 12.9,
+     "risk": 10.92
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 9,
+   "symbol": "HLT",
+   "name": "Hilton Worldwide",
+   "sector": "Consumer Discretionary",
+   "price": 357.279999,
+   "change_1d": 0.015202,
+   "final_score": 68.5,
+   "statistical_score": 66.016418,
+   "news_score": 67.2,
+   "fundamental_score": 67.6,
+   "neural_score": null,
+   "risk_score": 80.478226,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Muy positivo",
+   "summary": "Seleccionada porque: Precio +5.0% sobre la MA(99) (357.28 vs 340.33); La MA(25) está por encima de la MA(99); La MA(99) sube (+1.0% en 10 sesiones); Rentabilidad de 3 meses +13.8%; Supera al S&P 500 en +17.8 puntos en 3 meses; RSI(14) en 47: fuerza sin sobrecompra.",
+   "breakdown": {
+    "final_score": 68.5,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 30.81,
+     "news": 13.44,
+     "fundamental": 13.52,
+     "risk": 10.73
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 10,
+   "symbol": "META",
+   "name": "Meta Platforms",
+   "sector": "Communication Services",
+   "price": 736.890015,
+   "change_1d": 0.009134,
+   "final_score": 68.3,
+   "statistical_score": 65.362289,
+   "news_score": 69.3,
+   "fundamental_score": 75.3,
+   "neural_score": null,
+   "risk_score": 66.88842,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Muy positivo",
+   "summary": "Seleccionada porque: Precio +13.5% sobre la MA(99) (736.89 vs 649.41); Precio +12.4% sobre la MA(25); La MA(7) está por encima de la MA(25); La MA(25) está por encima de la MA(99); La MA(25) cruzó por encima de la MA(99) hace 1 sesiones; La MA(99) sube (+1.9% en 10 sesiones).",
+   "breakdown": {
+    "final_score": 68.3,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 30.5,
+     "news": 13.86,
+     "fundamental": 15.06,
+     "risk": 8.92
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 11,
+   "symbol": "APP",
+   "name": "AppLovin",
+   "sector": "Communication Services",
+   "price": 505.649994,
+   "change_1d": 0.01845,
+   "final_score": 68.1,
+   "statistical_score": 68.053818,
+   "news_score": 78.7,
+   "fundamental_score": 77.8,
+   "neural_score": null,
+   "risk_score": 37.880871,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Muy positivo",
+   "summary": "Seleccionada porque: Precio +48.8% sobre la MA(99) (505.65 vs 339.77); Precio +18.1% sobre la MA(25); La MA(7) está por encima de la MA(25); La MA(25) está por encima de la MA(99); La MA(25) cruzó por encima de la MA(99) hace 19 sesiones; La MA(99) sube (+1.9% en 10 sesiones).",
+   "breakdown": {
+    "final_score": 68.1,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 31.76,
+     "news": 15.74,
+     "fundamental": 15.56,
+     "risk": 5.05
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 12,
+   "symbol": "CDW",
+   "name": "CDW Corporation",
+   "sector": "Information Technology",
+   "price": 188.059998,
+   "change_1d": 0.017255,
+   "final_score": 67.6,
+   "statistical_score": 77.387253,
+   "news_score": 57.6,
+   "fundamental_score": 56.8,
+   "neural_score": null,
+   "risk_score": 64.364258,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Positivo",
+   "summary": "Seleccionada porque: Precio +21.3% sobre la MA(99) (188.06 vs 155.03); Precio +6.7% sobre la MA(25); La MA(7) está por encima de la MA(25); La MA(25) está por encima de la MA(99); La MA(99) sube (+2.5% en 10 sesiones); Rentabilidad de 3 meses +39.4%.",
+   "breakdown": {
+    "final_score": 67.6,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 36.11,
+     "news": 11.52,
+     "fundamental": 11.36,
+     "risk": 8.58
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 13,
+   "symbol": "HUM",
+   "name": "Humana",
+   "sector": "Health Care",
+   "price": 435.109985,
+   "change_1d": 0.002846,
+   "final_score": 66.9,
+   "statistical_score": 69.096146,
+   "news_score": 73.7,
+   "fundamental_score": 55.7,
+   "neural_score": null,
+   "risk_score": 65.77356,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Muy positivo",
+   "summary": "Seleccionada porque: Precio +7.3% sobre la MA(99) (435.11 vs 405.50); Precio +4.4% sobre la MA(25); La MA(7) está por encima de la MA(25); La MA(25) está por encima de la MA(99); La MA(99) sube (+1.3% en 10 sesiones); Rentabilidad de 3 meses +9.8%.",
+   "breakdown": {
+    "final_score": 66.9,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 32.24,
+     "news": 14.74,
+     "fundamental": 11.14,
+     "risk": 8.77
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 14,
+   "symbol": "OKTA",
+   "name": "Okta, Inc.",
+   "sector": "Information Technology",
+   "price": 230.470001,
+   "change_1d": -0.002597,
+   "final_score": 66.9,
+   "statistical_score": 70.964684,
+   "news_score": 78.0,
+   "fundamental_score": 62.4,
+   "neural_score": null,
+   "risk_score": 42.465477,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Muy positivo",
+   "summary": "Seleccionada porque: Precio +20.7% sobre la MA(99) (230.47 vs 190.91); Precio +8.7% sobre la MA(25); La MA(7) está por encima de la MA(25); La MA(25) está por encima de la MA(99); La MA(99) sube (+4.1% en 10 sesiones); Rentabilidad de 3 meses +18.1%.",
+   "breakdown": {
+    "final_score": 66.9,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 33.12,
+     "news": 15.6,
+     "fundamental": 12.48,
+     "risk": 5.66
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 15,
+   "symbol": "RKT",
+   "name": "Rocket Companies",
+   "sector": "Financials",
+   "price": 15.64,
+   "change_1d": 0.018229,
+   "final_score": 66.9,
+   "statistical_score": 71.551743,
+   "news_score": 67.2,
+   "fundamental_score": 67.9,
+   "neural_score": null,
+   "risk_score": 48.442616,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Muy positivo",
+   "summary": "Seleccionada porque: Precio +15.9% sobre la MA(99) (15.64 vs 13.50); Precio +3.7% sobre la MA(25); La MA(7) está por encima de la MA(25); La MA(25) está por encima de la MA(99); La MA(99) sube (+1.6% en 10 sesiones); Rentabilidad de 3 meses +28.5%.",
+   "breakdown": {
+    "final_score": 66.9,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 33.39,
+     "news": 13.44,
+     "fundamental": 13.58,
+     "risk": 6.46
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 16,
+   "symbol": "ABBV",
+   "name": "AbbVie",
+   "sector": "Health Care",
+   "price": 292.619995,
+   "change_1d": 0.006466,
+   "final_score": 66.6,
+   "statistical_score": 68.197876,
+   "news_score": 60.1,
+   "fundamental_score": 59.7,
+   "neural_score": null,
+   "risk_score": 81.376579,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Positivo",
+   "summary": "Seleccionada porque: Precio +6.6% sobre la MA(99) (292.62 vs 274.47); Precio +1.3% sobre la MA(25); La MA(25) está por encima de la MA(99); La MA(99) sube (+1.3% en 10 sesiones); Rentabilidad de 3 meses +11.4%; Supera al S&P 500 en +15.3 puntos en 3 meses.",
+   "breakdown": {
+    "final_score": 66.6,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 31.83,
+     "news": 12.02,
+     "fundamental": 11.94,
+     "risk": 10.85
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 17,
+   "symbol": "IQV",
+   "name": "IQVIA",
+   "sector": "Health Care",
+   "price": 276.670013,
+   "change_1d": 0.015974,
+   "final_score": 66.6,
+   "statistical_score": 67.541183,
+   "news_score": 67.0,
+   "fundamental_score": 57.5,
+   "neural_score": null,
+   "risk_score": 76.259041,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Muy positivo",
+   "summary": "Seleccionada porque: Precio +5.6% sobre la MA(99) (276.67 vs 262.04); Precio +6.3% sobre la MA(25); La MA(7) está por encima de la MA(25); La MA(99) sube (+1.5% en 10 sesiones); Rentabilidad de 3 meses +2.3%; Supera al S&P 500 en +6.3 puntos en 3 meses.",
+   "breakdown": {
+    "final_score": 66.6,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 31.52,
+     "news": 13.4,
+     "fundamental": 11.5,
+     "risk": 10.17
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 18,
+   "symbol": "FTV",
+   "name": "Fortive",
+   "sector": "Industrials",
+   "price": 65.050003,
+   "change_1d": 0.005721,
+   "final_score": 66.3,
+   "statistical_score": 62.814335,
+   "news_score": 65.3,
+   "fundamental_score": 68.2,
+   "neural_score": null,
+   "risk_score": 77.495903,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Muy positivo",
+   "summary": "Seleccionada porque: Precio +6.3% sobre la MA(99) (65.05 vs 61.19); La MA(25) está por encima de la MA(99); La MA(99) sube (+0.5% en 10 sesiones); Rentabilidad de 3 meses +16.1%; Supera al S&P 500 en +20.1 puntos en 3 meses; RSI(14) en 51: fuerza sin sobrecompra.",
+   "breakdown": {
+    "final_score": 66.3,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 29.31,
+     "news": 13.06,
+     "fundamental": 13.64,
+     "risk": 10.33
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 19,
+   "symbol": "GDDY",
+   "name": "GoDaddy",
+   "sector": "Information Technology",
+   "price": 105.160004,
+   "change_1d": 0.02246,
+   "final_score": 66.3,
+   "statistical_score": 63.41069,
+   "news_score": 69.4,
+   "fundamental_score": 76.0,
+   "neural_score": null,
+   "risk_score": 57.285667,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Muy positivo",
+   "summary": "Seleccionada porque: Precio +2.9% sobre la MA(99) (105.16 vs 102.23); Precio +3.3% sobre la MA(25); La MA(7) está por encima de la MA(25); La MA(7) cruzó por encima de la MA(25) hace 0 sesiones; La MA(99) sube (+0.9% en 10 sesiones); Rentabilidad de 3 meses +8.3%.",
+   "breakdown": {
+    "final_score": 66.3,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 29.59,
+     "news": 13.88,
+     "fundamental": 15.2,
+     "risk": 7.64
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 20,
+   "symbol": "IR",
+   "name": "Ingersoll Rand",
+   "sector": "Industrials",
+   "price": 85.410004,
+   "change_1d": 0.00223,
+   "final_score": 66.0,
+   "statistical_score": 66.31691,
+   "news_score": 61.3,
+   "fundamental_score": 69.7,
+   "neural_score": null,
+   "risk_score": 66.631859,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Positivo",
+   "summary": "Seleccionada porque: Precio +6.5% sobre la MA(99) (85.41 vs 80.23); Precio +1.0% sobre la MA(25); La MA(25) está por encima de la MA(99); Rentabilidad de 3 meses +12.3%; Supera al S&P 500 en +16.2 puntos en 3 meses; RSI(14) en 54: fuerza sin sobrecompra.",
+   "breakdown": {
+    "final_score": 66.0,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 30.95,
+     "news": 12.26,
+     "fundamental": 13.94,
+     "risk": 8.88
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 21,
+   "symbol": "ALLE",
+   "name": "Allegion",
+   "sector": "Industrials",
+   "price": 182.759995,
+   "change_1d": 0.01017,
+   "final_score": 65.8,
+   "statistical_score": 61.520302,
+   "news_score": 66.2,
+   "fundamental_score": 65.9,
+   "neural_score": null,
+   "risk_score": 79.908653,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Muy positivo",
+   "summary": "Seleccionada porque: Precio +7.7% sobre la MA(99) (182.76 vs 169.66); La MA(25) está por encima de la MA(99); La MA(99) sube (+1.4% en 10 sesiones); Rentabilidad de 3 meses +18.7%; Supera al S&P 500 en +22.6 puntos en 3 meses; RSI(14) en 49: fuerza sin sobrecompra.",
+   "breakdown": {
+    "final_score": 65.8,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 28.71,
+     "news": 13.24,
+     "fundamental": 13.18,
+     "risk": 10.65
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 22,
+   "symbol": "ZTS",
+   "name": "Zoetis",
+   "sector": "Health Care",
+   "price": 84.349998,
+   "change_1d": 0.017368,
+   "final_score": 65.6,
+   "statistical_score": 76.512932,
+   "news_score": 51.8,
+   "fundamental_score": 60.1,
+   "neural_score": null,
+   "risk_score": 56.087948,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Neutral",
+   "summary": "Seleccionada porque: Precio +9.1% sobre la MA(99) (84.35 vs 77.30); Precio +4.2% sobre la MA(25); La MA(7) está por encima de la MA(25); La MA(25) está por encima de la MA(99); La MA(7) cruzó por encima de la MA(25) hace 0 sesiones; La MA(99) sube (+0.6% en 10 sesiones).",
+   "breakdown": {
+    "final_score": 65.6,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 35.71,
+     "news": 10.36,
+     "fundamental": 12.02,
+     "risk": 7.48
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 23,
+   "symbol": "CEG",
+   "name": "Constellation Energy",
+   "sector": "Utilities",
+   "price": 280.654999,
+   "change_1d": -0.003568,
+   "final_score": 65.4,
+   "statistical_score": 61.39711,
+   "news_score": 81.7,
+   "fundamental_score": 68.4,
+   "neural_score": null,
+   "risk_score": 50.600307,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Muy positivo",
+   "summary": "Seleccionada porque: Precio +5.4% sobre la MA(99) (280.65 vs 266.27); Precio +11.3% sobre la MA(25); La MA(7) está por encima de la MA(25); La MA(7) cruzó por encima de la MA(25) hace 3 sesiones; Rentabilidad de 3 meses +6.8%; Supera al S&P 500 en +10.7 puntos en 3 meses.",
+   "breakdown": {
+    "final_score": 65.4,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 28.65,
+     "news": 16.34,
+     "fundamental": 13.68,
+     "risk": 6.75
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 24,
+   "symbol": "ROIV",
+   "name": "Roivant Sciences",
+   "sector": "Health Care",
+   "price": 43.619999,
+   "change_1d": 0.008788,
+   "final_score": 64.9,
+   "statistical_score": 70.525665,
+   "news_score": 65.3,
+   "fundamental_score": 50.6,
+   "neural_score": null,
+   "risk_score": 66.336327,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Muy positivo",
+   "summary": "Seleccionada porque: Precio +13.0% sobre la MA(99) (43.62 vs 38.61); Precio +0.4% sobre la MA(25); La MA(25) está por encima de la MA(99); La MA(99) sube (+2.3% en 10 sesiones); Rentabilidad de 3 meses +21.8%; Supera al S&P 500 en +25.8 puntos en 3 meses.",
+   "breakdown": {
+    "final_score": 64.9,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 32.91,
+     "news": 13.06,
+     "fundamental": 10.12,
+     "risk": 8.84
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 25,
+   "symbol": "GEHC",
+   "name": "GE HealthCare",
+   "sector": "Health Care",
+   "price": 79.629997,
+   "change_1d": 0.00721,
+   "final_score": 64.8,
+   "statistical_score": 61.456772,
+   "news_score": 67.6,
+   "fundamental_score": 63.7,
+   "neural_score": null,
+   "risk_score": 73.703819,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Muy positivo",
+   "summary": "Seleccionada porque: Precio +7.8% sobre la MA(99) (79.63 vs 73.86); La MA(25) está por encima de la MA(99); La MA(99) sube (+1.5% en 10 sesiones); Rentabilidad de 3 meses +19.6%; Supera al S&P 500 en +23.5 puntos en 3 meses; RSI(14) en 51: fuerza sin sobrecompra.",
+   "breakdown": {
+    "final_score": 64.8,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 28.68,
+     "news": 13.52,
+     "fundamental": 12.74,
+     "risk": 9.83
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 26,
+   "symbol": "PSX",
+   "name": "Phillips 66",
+   "sector": "Energy",
+   "price": 252.809998,
+   "change_1d": 0.004171,
+   "final_score": 64.8,
+   "statistical_score": 60.493774,
+   "news_score": 56.8,
+   "fundamental_score": 80.9,
+   "neural_score": null,
+   "risk_score": 67.583961,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Positivo",
+   "summary": "Seleccionada porque: Precio +3.5% sobre la MA(25); La MA(7) está por encima de la MA(25); La MA(7) cruzó por encima de la MA(25) hace 0 sesiones; La MA(99) sube (+1.5% en 10 sesiones); Supera al S&P 500 en +3.3 puntos en 3 meses; MACD por encima de su línea de señal (histograma positivo).",
+   "breakdown": {
+    "final_score": 64.8,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 28.23,
+     "news": 11.36,
+     "fundamental": 16.18,
+     "risk": 9.01
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 27,
+   "symbol": "PANW",
+   "name": "Palo Alto Networks",
+   "sector": "Information Technology",
+   "price": 500.950012,
+   "change_1d": 0.00876,
+   "final_score": 64.7,
+   "statistical_score": 70.058083,
+   "news_score": 74.5,
+   "fundamental_score": 50.6,
+   "neural_score": null,
+   "risk_score": 52.519821,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Muy positivo",
+   "summary": "Seleccionada porque: Precio +31.2% sobre la MA(99) (500.95 vs 381.80); Precio +16.0% sobre la MA(25); La MA(7) está por encima de la MA(25); La MA(25) está por encima de la MA(99); La MA(25) cruzó por encima de la MA(99) hace 11 sesiones; La MA(99) sube (+3.8% en 10 sesiones).",
+   "breakdown": {
+    "final_score": 64.7,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 32.69,
+     "news": 14.9,
+     "fundamental": 10.12,
+     "risk": 7.0
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 28,
+   "symbol": "PLTR",
+   "name": "Palantir Technologies",
+   "sector": "Information Technology",
+   "price": 208.160004,
+   "change_1d": 0.001588,
+   "final_score": 64.2,
+   "statistical_score": 64.318031,
+   "news_score": 57.0,
+   "fundamental_score": 72.4,
+   "neural_score": null,
+   "risk_score": 61.913868,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Positivo",
+   "summary": "Seleccionada porque: Precio +15.0% sobre la MA(99) (208.16 vs 181.08); Precio +15.1% sobre la MA(25); La MA(7) está por encima de la MA(25); La MA(99) sube (+3.6% en 10 sesiones); Rentabilidad de 3 meses +9.7%; Supera al S&P 500 en +13.7 puntos en 3 meses.",
+   "breakdown": {
+    "final_score": 64.2,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 30.02,
+     "news": 11.4,
+     "fundamental": 14.48,
+     "risk": 8.26
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 29,
+   "symbol": "VST",
+   "name": "Vistra Corp.",
+   "sector": "Utilities",
+   "price": 148.740005,
+   "change_1d": 0.005544,
+   "final_score": 64.2,
+   "statistical_score": 58.890404,
+   "news_score": 80.6,
+   "fundamental_score": 66.9,
+   "neural_score": null,
+   "risk_score": 54.36335,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Muy positivo",
+   "summary": "Seleccionada porque: Precio +6.9% sobre la MA(99) (148.74 vs 139.19); Precio +13.1% sobre la MA(25); La MA(7) está por encima de la MA(25); Rentabilidad de 3 meses +7.6%; Supera al S&P 500 en +11.5 puntos en 3 meses; MACD por encima de su línea de señal (histograma positivo).",
+   "breakdown": {
+    "final_score": 64.2,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 27.48,
+     "news": 16.12,
+     "fundamental": 13.38,
+     "risk": 7.25
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  },
+  {
+   "rank": 30,
+   "symbol": "RCL",
+   "name": "Royal Caribbean Group",
+   "sector": "Consumer Discretionary",
+   "price": 309.440002,
+   "change_1d": 0.004317,
+   "final_score": 63.9,
+   "statistical_score": 60.295708,
+   "news_score": 71.6,
+   "fundamental_score": 65.0,
+   "neural_score": null,
+   "risk_score": 63.444427,
+   "opportunity_probability": null,
+   "confidence": null,
+   "expected_return": null,
+   "expected_drawdown": null,
+   "news_label": "Muy positivo",
+   "summary": "Seleccionada porque: Precio +5.8% sobre la MA(99) (309.44 vs 292.43); La MA(25) está por encima de la MA(99); La MA(99) sube (+0.1% en 10 sesiones); Rentabilidad de 3 meses +28.1%; Supera al S&P 500 en +32.1 puntos en 3 meses; RSI(14) en 47: fuerza sin sobrecompra.",
+   "breakdown": {
+    "final_score": 63.9,
+    "weights_used": {
+     "statistical": 0.4667,
+     "news": 0.2,
+     "fundamental": 0.2,
+     "risk": 0.1333
+    },
+    "configured_weights": {
+     "statistical": 0.35,
+     "news": 0.15,
+     "fundamental": 0.15,
+     "neural": 0.25,
+     "risk": 0.1
+    },
+    "contributions": {
+     "statistical": 28.14,
+     "news": 14.32,
+     "fundamental": 13.0,
+     "risk": 8.46
+    },
+    "missing": [
+     "neural"
+    ]
+   }
+  }
+ ],
+ "events": [
+  {
+   "type": "closed",
+   "trade_id": "T00046",
+   "symbol": "VLTO",
+   "date": "2026-12-24",
+   "price": 117.65,
+   "reason": "Fin del periodo de mantenimiento",
+   "return": -0.021542
+  },
+  {
+   "type": "signal",
+   "trade_id": "T00071",
+   "symbol": "ABNB",
+   "date": "2026-12-24",
+   "price": 184.62,
+   "final_score": 73.9
+  }
+ ],
+ "ranking_weights": {
+  "statistical": 0.35,
+  "news": 0.15,
+  "fundamental": 0.15,
+  "neural": 0.25,
+  "risk": 0.1
+ }
+}
