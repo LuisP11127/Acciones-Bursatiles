@@ -1,7 +1,7 @@
 {
  "task": "model_training",
- "started_at": "2026-12-19T17:16:41+00:00",
- "finished_at": "2026-12-19T17:29:28+00:00",
+ "started_at": "2026-12-26T17:50:36+00:00",
+ "finished_at": "2026-12-26T18:02:38+00:00",
  "counters": {
   "symbols_updated": 507,
   "symbols_stale": 0,
@@ -11,14 +11,14 @@
  },
  "info": {
   "universe_size": 503,
-  "dataset_rows": 2003233,
-  "dataset_labeled_samples": 1826183,
+  "dataset_rows": 2002477,
+  "dataset_labeled_samples": 1824923,
   "dataset_symbols": 499,
-  "backtest_period": "2019-01-02 → 2026-11-19",
-  "candidate_version": "model_v012",
+  "backtest_period": "2019-01-02 → 2026-11-25",
+  "candidate_version": "model_v013",
   "promoted": false,
   "production_version": null,
-  "oos_auc": 0.521,
+  "oos_auc": 0.5157,
   "status": "ok"
  },
  "errors": [],

@@ -1,0 +1,81 @@
+{
+ "generated_at": "2026-12-26T18:02:38+00:00",
+ "data_as_of": "2026-12-24",
+ "period": {
+  "start": "2019-01-02",
+  "end": "2026-11-25",
+  "sessions": 1987
+ },
+ "model_version": "model_v013",
+ "neural_available": true,
+ "summary": {
+  "combined": {
+   "total_return": 0.042027,
+   "cagr": 0.005227,
+   "sharpe": 0.102447,
+   "sortino": 0.134874,
+   "max_drawdown": -0.286514,
+   "volatility": 0.101409,
+   "win_rate": 0.474606,
+   "profit_factor": 1.0233,
+   "trades": 1142,
+   "avg_holding_days": 14.87303,
+   "exposure": 0.399127
+  },
+  "statistical_only": {
+   "total_return": 0.401719,
+   "cagr": 0.043696,
+   "sharpe": 0.381059,
+   "sortino": 0.516179,
+   "max_drawdown": -0.283524,
+   "volatility": 0.137259,
+   "win_rate": 0.523173,
+   "profit_factor": 1.106153,
+   "trades": 2244,
+   "avg_holding_days": 17.404189,
+   "exposure": 0.923018
+  },
+  "neural_only": {
+   "total_return": 0.303065,
+   "cagr": 0.034094,
+   "sharpe": 0.381487,
+   "sortino": 0.522768,
+   "max_drawdown": -0.275347,
+   "volatility": 0.101611,
+   "win_rate": 0.453088,
+   "profit_factor": 1.097451,
+   "trades": 2558,
+   "avg_holding_days": 6.51251,
+   "exposure": 0.356894
+  },
+  "ma_crossover": {
+   "total_return": 1.087601,
+   "cagr": 0.097697,
+   "sharpe": 0.709064,
+   "sortino": 1.001516,
+   "max_drawdown": -0.230153,
+   "volatility": 0.146997,
+   "win_rate": 0.49607,
+   "profit_factor": 1.154293,
+   "trades": 2417,
+   "avg_holding_days": 15.230451,
+   "exposure": 0.862301
+  },
+  "buy_hold_benchmark": {
+   "total_return": 2.210279,
+   "cagr": 0.159183,
+   "sharpe": 0.862609,
+   "sortino": 1.221019,
+   "max_drawdown": -0.337173,
+   "volatility": 0.193335
+  },
+  "equal_weight_universe": {
+   "total_return": 3.015738,
+   "cagr": 0.192518,
+   "sharpe": 0.979696,
+   "sortino": 1.394238,
+   "max_drawdown": -0.384749,
+   "volatility": 0.200788
+  }
+ }
+}
