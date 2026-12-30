@@ -1,24 +1,24 @@
 {
  "task": "market_update",
- "started_at": "2026-12-29T04:13:16+00:00",
- "finished_at": "2026-12-29T04:15:51+00:00",
+ "started_at": "2026-12-30T02:40:24+00:00",
+ "finished_at": "2026-12-30T02:42:51+00:00",
  "counters": {
   "symbols_updated": 507,
   "symbols_stale": 0,
   "symbols_failed": 0,
   "symbols_rejected_quality": 4,
   "symbols_analyzed": 499,
-  "news_items_processed": 882,
-  "paper_opened": 1,
+  "news_items_processed": 884,
+  "paper_opened": 2,
   "paper_closed": 2,
   "paper_signal": 2,
-  "news_archived": 565
+  "news_archived": 309
  },
  "info": {
-  "expected_session": "2026-12-28",
+  "expected_session": "2026-12-29",
   "mode": "PAPER_TRADING",
   "universe_size": 503,
-  "data_as_of": "2026-12-28",
+  "data_as_of": "2026-12-29",
   "symbols_eligible": 499,
   "model_version": null,
   "opportunities": 30,
