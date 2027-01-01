@@ -435,6 +435,13 @@
    "cash": 424.72,
    "invested": 97553.38,
    "open_positions": 20
+  },
+  {
+   "date": "2026-12-31",
+   "equity": 96935.19,
+   "cash": 424.72,
+   "invested": 96510.47,
+   "open_positions": 20
   }
  ]
 }
